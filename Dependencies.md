@@ -2,7 +2,7 @@
 This is the list of libraries that are directly referenced in the pom.xml files (main, core, web) as dependencies. Transitive dependencies required by this libraries are not listed.
 
 groupId | artifactId | currently used version | latest version available | scope
-------- | ---------- | ------- | ---- 
+------- | ---------- | ---------------------- | ------------------------ | -----
 org.akaza.openclinica | OpenClinica-core | 3.14 | |
 antlr | antlr | 2.7.6 | |
 cglib | cglib-nodep | 2.1_3 | |
