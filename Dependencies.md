@@ -6,16 +6,16 @@ This is the list of libraries that are directly referenced in the pom.xml files 
 groupId | artifactId | currently<br/>used<br/>version | latest<br/>version<br/>available | scope
 ------- | ---------- | ---------------------- | ------------------------ | -----
 org.akaza.openclinica | OpenClinica-core | 3.14 | - | compile
-antlr | antlr | 2.7.6 | |
-cglib | cglib-nodep | 2.1_3 | |
-ch.qos.logback | logback-access | 1.1.2 | |
-ch.qos.logback | logback-classic | 1.1.2 | |
-ch.qos.logback | logback-core | 1.1.2 | |
-com.ecyrd.speed4j | speed4j | 0.12 | |
-com.googlecode.<br/>ehcache-spring-annotations | ehcache-spring-annotations | 1.1.3 | |
-com.lowagie | itext | 2.1.2 | | compile
-com.mockrunner.jdk15.jee5 | mockrunner | 0.4.2 | | test
-com.mockrunner.jdk15.jee5 | mockrunner-servlet | 0.4.2 | | test
+antlr | antlr | 2.7.6<br/>(Jan-2006) | replaced by<br/>org.antlr:antlr4<br/>4.7.1<br/>(Dec-2018)| compile
+cglib | cglib-nodep | 2.1_3<br/>(Nov-2005) | 3.2.10<br/>(Dec-2018)| compile
+ch.qos.logback | logback-access | 1.1.2<br/>(Apr-2014) | 1.2.3<br/>(Mar-2017)| compile
+ch.qos.logback | logback-classic | 1.1.2<br/>(Apr-2014) | 1.2.3<br/>(Mar-2017)| compile
+ch.qos.logback | logback-core | 1.1.2<br/>(Apr-2014) | 1.2.3<br/>(Mar-2017)| compile
+com.ecyrd.speed4j | speed4j | 0.12<br/>(Oct-2011) | 0.18<br/>(Oct-2013) | compile
+com.googlecode.<br/>ehcache-spring-annotations | ehcache-spring-annotations | 1.1.3<br/>(Mar-2011) | 1.2.0<br/>(Sep-2011)| compile
+com.lowagie | itext | 2.1.2<br/>(May-2008) | replaced by<br/>com.itextpdf:itextpdf<br/>5.5.13<br/>(Jan-2018) | compile
+com.mockrunner.jdk15.jee5 | mockrunner | 0.4.2 | **available from the OC repo only** | test
+com.mockrunner.jdk15.jee5 | mockrunner-servlet | 0.4.2 | **available from the OC repo only** | test
 commons-beanutils | commons-beanutils | 1.8.0 | | runtime
 commons-beanutils | commons-beanutils-core | 1.8.3 | |
 commons-collections | commons-collections | 3.2.1 | | compile
@@ -114,5 +114,13 @@ xom | xom | 1.2.5 | |
 
 ## necessary updates
 ### [commons-fileupload:commons-fileupload](https://mvnrepository.com/artifact/commons-fileupload/commons-fileupload)
-reason: There are security issues (high and moderate severity) with versions < 1.3.3.
+reason: There are security issues (high and moderate severity) with versions < 1.3.3.  
 proposed update: version 1.3.3 or higher (currently 1.4)
+
+### com.mockrunner.jdk15.jee5:mockrunner
+This lib is only available from the OC repository.<br/>
+_com.mockrunner:mockrunner_ is public available and might be an alternative.
+
+### com.mockrunner.jdk15.jee5:mockrunner-servlet
+This lib is only available from the OC repository.<br/>
+_com.mockrunner:mockrunner-servlet_ is public available and might be an alternative.
