@@ -1,112 +1,112 @@
 # Dependencies
 This is the list of libraries that are directly referenced in the pom.xml files (main, core, web) as dependencies. Transitive dependencies required by this libraries are not listed.
 
-groupId | artifactId | version | scope
+groupId | artifactId | currently used version | latest version available | scope
 ------- | ---------- | ------- | ---- 
-org.akaza.openclinica | OpenClinica-core | 3.14 |
-antlr | antlr | 2.7.6 |
-cglib | cglib-nodep | 2.1_3 |
-ch.qos.logback | logback-access | 1.1.2 |
-ch.qos.logback | logback-classic | 1.1.2 |
-ch.qos.logback | logback-core | 1.1.2 |
-com.ecyrd.speed4j | speed4j | 0.12 |
-com.googlecode.ehcache-spring-annotations | ehcache-spring-annotations | 1.1.3 |
-com.lowagie | itext | 2.1.2 | compile
-com.mockrunner.jdk15.jee5 | mockrunner | 0.4.2 | test
-com.mockrunner.jdk15.jee5 | mockrunner-servlet | 0.4.2 | test
-commons-beanutils | commons-beanutils | 1.8.0 | runtime
-commons-beanutils | commons-beanutils-core | 1.8.3 |
-commons-collections | commons-collections | 3.2.1 | compile
-commons-dbcp | commons-dbcp | 1.4 |
-commons-digester | commons-digester | 1.7 | compile
-commons-fileupload | commons-fileupload | 1.2.1 | compile
-commons-httpclient | commons-httpclient | 3.1 | test
-commons-io | commons-io | 1.4 | compile
-commons-lang | commons-lang | 2.3 |
-commons-math | commons-math | 1.1 | compile
-commons-validator | commons-validator | 1.3.1 | compile
-com.sun.jersey.contribs | jersey-spring | 1.13 |
-com.sun.jersey | jersey-client | 1.17.1 |
-com.sun.jersey | jersey-server | 1.17.1 |
-httpunit | httpunit | 1.6.1 | test
-io.dropwizard.metrics | metrics-core | 3.1.2 |
-io.dropwizard.metrics | metrics-healthchecks | 3.1.0 |
-io.dropwizard.metrics | metrics-jvm | 3.1.2 |
-javassist | javassist | 3.8.0.GA |
-javax.mail | mail | 1.4 | compile
-javax.servlet | javax.servlet-api | 3.1.0 | provided
-javax.servlet | jstl | 1.1.2 | runtime
-javax.servlet | servlet-api | 2.4 | provided
-javax.servlet.jsp | jsp-api | 2.0 | provided
-javax.transaction | transaction-api | 1.1 |
-javax.validation | validation-api | 1.0.0.GA |
-joda-time | joda-time | 1.6 |
-junit | junit | 4.11 | test
-log4jdbc | log4jdbc4 | 1.2 |
-log4j | log4j | 1.2.14 |
-net.sf.ehcache | ehcache-core | 2.1.0 | pom</type></dependency>
-net.sf.ezmorph | ezmorph | 1.0.6 |
-net.sf.json-lib | json-lib | 2.4 | jdk15</classifier></dependency>
-net.sf.saxon | saxon | 8.7 |
-net.sf.saxon | saxon-dom | 8.7 |
-net.sourceforge.jexcelapi | jxl | 2.6.10 | compile
-net.sourceforge.pjl-comp-filter | pjl-comp-filter | 1.6.4 |
-opensymphony | sitemesh | 2.3 |
-oracle.ojdbc14 | ojdbc14 | 10g |
-org.akaza.openclinica.odm | openclinica-odm | 2.2 |
-org.apache.poi | poi | 3.0.1-FINAL | compile
-org.apache.ws.commons.schema | XmlSchema | 1.4.7 |
-org.apache.xmlgraphics | fop | 1.0 |
-org.apache.xmlgraphics | xmlgraphics-commons | 1.4 |
-org.codehaus.castor | castor | 1.2 |
-org.codehaus.castor | castor-core | 1.3.3 |
-org.codehaus.castor | castor-xml | 1.3.1 |
-org.codehaus.jackson | jackson-core-asl | 1.5.3 |
-org.codehaus.jackson | jackson-core-lgpl | 1.8.1 |
-org.codehaus.jackson | jackson-mapper-asl | 1.5.3 |
-org.codehaus.jackson | jackson-mapper-lgpl | 1.8.1 |
-org.codehaus.janino | janino | 2.7.5 |
-org.dbunit | dbunit | 2.4.9 | test
-org.freemarker | freemarker | 2.3.19 |
-org.hibernate | hibernate-annotations | 3.5.1-Final |
-org.hibernate | hibernate-core | 3.5.1-Final |
-org.hibernate | hibernate-validator | 4.0.2.GA |
-org.jdom | jdom | 1.1 | compile
-org.jmesa | jmesa | 2.4.2-oc |
-org.liquibase | liquibase-core | 1.9.5 |
-org.liquibase | liquibase-plugin | 1.9.5.0 |
-org.mockito | mockito-all | 1.9.5 | test
-org.mvel | mvel2 | 2.0.19 |
-org.quartz-scheduler | quartz | 1.8.6 |
-org.quartz-scheduler | quartz-oracle | 1.8.6 |
-org.slf4j | jcl-over-slf4j | 1.7.6 | runtime
-org.slf4j | jul-to-slf4j | 1.7.6 |
-org.slf4j | slf4j-api | 1.7.6 |
-org.slf4j | slf4j-log4j12 | 1.7.6 | test
-org.springframework | spring-aop | 3.0.5.RELEASE |
-org.springframework | spring-aspects | 3.0.5.RELEASE |
-org.springframework | spring-context | 3.0.5.RELEASE |
-org.springframework | spring-jdbc | 3.0.5.RELEASE |
-org.springframework | spring-orm | 3.0.5.RELEASE |
-org.springframework | spring-oxm | 3.0.5.RELEASE |
-org.springframework | spring-test | 3.0.5.RELEASE |
-org.springframework | spring-tx | 3.0.5.RELEASE |
-org.springframework | spring-web | 3.0.5.RELEASE |
-org.springframework | spring-web | 3.0.5.RELEASE |
-org.springframework | spring-webmvc | 3.0.5.RELEASE |
-org.springframework.security | spring-security-acl | 3.0.5.RELEASE |
-org.springframework.security | spring-security-config | 3.0.5.RELEASE |
-org.springframework.security | spring-security-core | 3.0.5.RELEASE |
-org.springframework.security | spring-security-ldap | 3.0.5.RELEASE |
-org.springframework.security | spring-security-taglibs | 3.0.5.RELEASE |
-org.springframework.security | spring-security-web | 3.0.5.RELEASE |
-org.springframework.security | spring-security-web | 3.0.5.RELEASE | test
-org.springframework.security.oauth | spring-security-oauth | 1.0.0.M2 |
-oro | oro | 2.0.8 | compile
-postgresql | postgresql | 9.1-901-1.jdbc4 | runtime
-rome | rome | 1.0 | compile
-rome | rome-fetcher | 1.0 | compile
-struts | struts | 1.2.4 | test
-taglibs | standard | 1.1.2 | runtime
-xom | xom | 1.2.5 |
+org.akaza.openclinica | OpenClinica-core | 3.14 | |
+antlr | antlr | 2.7.6 | |
+cglib | cglib-nodep | 2.1_3 | |
+ch.qos.logback | logback-access | 1.1.2 | |
+ch.qos.logback | logback-classic | 1.1.2 | |
+ch.qos.logback | logback-core | 1.1.2 | |
+com.ecyrd.speed4j | speed4j | 0.12 | |
+com.googlecode.ehcache-spring-annotations | ehcache-spring-annotations | 1.1.3 | |
+com.lowagie | itext | 2.1.2 | | compile
+com.mockrunner.jdk15.jee5 | mockrunner | 0.4.2 | | test
+com.mockrunner.jdk15.jee5 | mockrunner-servlet | 0.4.2 | | test
+commons-beanutils | commons-beanutils | 1.8.0 | | runtime
+commons-beanutils | commons-beanutils-core | 1.8.3 | |
+commons-collections | commons-collections | 3.2.1 | | compile
+commons-dbcp | commons-dbcp | 1.4 | |
+commons-digester | commons-digester | 1.7 | | compile
+commons-fileupload | commons-fileupload | 1.2.1 | | compile
+commons-httpclient | commons-httpclient | 3.1 | | test
+commons-io | commons-io | 1.4 | | compile
+commons-lang | commons-lang | 2.3 | |
+commons-math | commons-math | 1.1 | | compile
+commons-validator | commons-validator | 1.3.1 | | compile
+com.sun.jersey.contribs | jersey-spring | 1.13 | |
+com.sun.jersey | jersey-client | 1.17.1 | |
+com.sun.jersey | jersey-server | 1.17.1 | |
+httpunit | httpunit | 1.6.1 | | test
+io.dropwizard.metrics | metrics-core | 3.1.2 | |
+io.dropwizard.metrics | metrics-healthchecks | 3.1.0 | |
+io.dropwizard.metrics | metrics-jvm | 3.1.2 | |
+javassist | javassist | 3.8.0.GA | |
+javax.mail | mail | 1.4 | | compile
+javax.servlet | javax.servlet-api | 3.1.0 | | provided
+javax.servlet | jstl | 1.1.2 | | runtime
+javax.servlet | servlet-api | 2.4 | | provided
+javax.servlet.jsp | jsp-api | 2.0 | | provided
+javax.transaction | transaction-api | 1.1 | |
+javax.validation | validation-api | 1.0.0.GA | |
+joda-time | joda-time | 1.6 | |
+junit | junit | 4.11 | | test
+log4jdbc | log4jdbc4 | 1.2 | |
+log4j | log4j | 1.2.14 | |
+net.sf.ehcache | ehcache-core | 2.1.0 | | pom</type></dependency>
+net.sf.ezmorph | ezmorph | 1.0.6 | |
+net.sf.json-lib | json-lib | 2.4 | |
+net.sf.saxon | saxon | 8.7 | |
+net.sf.saxon | saxon-dom | 8.7 | |
+net.sourceforge.jexcelapi | jxl | 2.6.10 | | compile
+net.sourceforge.pjl-comp-filter | pjl-comp-filter | 1.6.4 | |
+opensymphony | sitemesh | 2.3 | |
+oracle.ojdbc14 | ojdbc14 | 10g | |
+org.akaza.openclinica.odm | openclinica-odm | 2.2 | |
+org.apache.poi | poi | 3.0.1-FINAL | | compile
+org.apache.ws.commons.schema | XmlSchema | 1.4.7 | |
+org.apache.xmlgraphics | fop | 1.0 | |
+org.apache.xmlgraphics | xmlgraphics-commons | 1.4 | |
+org.codehaus.castor | castor | 1.2 | |
+org.codehaus.castor | castor-core | 1.3.3 | |
+org.codehaus.castor | castor-xml | 1.3.1 | |
+org.codehaus.jackson | jackson-core-asl | 1.5.3 | |
+org.codehaus.jackson | jackson-core-lgpl | 1.8.1 | |
+org.codehaus.jackson | jackson-mapper-asl | 1.5.3 | |
+org.codehaus.jackson | jackson-mapper-lgpl | 1.8.1 | |
+org.codehaus.janino | janino | 2.7.5 | |
+org.dbunit | dbunit | 2.4.9 | | test
+org.freemarker | freemarker | 2.3.19 | |
+org.hibernate | hibernate-annotations | 3.5.1-Final | |
+org.hibernate | hibernate-core | 3.5.1-Final | |
+org.hibernate | hibernate-validator | 4.0.2.GA | |
+org.jdom | jdom | 1.1 | | compile
+org.jmesa | jmesa | 2.4.2-oc | |
+org.liquibase | liquibase-core | 1.9.5 | |
+org.liquibase | liquibase-plugin | 1.9.5.0 | |
+org.mockito | mockito-all | 1.9.5 | | test
+org.mvel | mvel2 | 2.0.19 | |
+org.quartz-scheduler | quartz | 1.8.6 | |
+org.quartz-scheduler | quartz-oracle | 1.8.6 | |
+org.slf4j | jcl-over-slf4j | 1.7.6 | | runtime
+org.slf4j | jul-to-slf4j | 1.7.6 | |
+org.slf4j | slf4j-api | 1.7.6 | |
+org.slf4j | slf4j-log4j12 | 1.7.6 | | test
+org.springframework | spring-aop | 3.0.5.RELEASE | |
+org.springframework | spring-aspects | 3.0.5.RELEASE | |
+org.springframework | spring-context | 3.0.5.RELEASE | |
+org.springframework | spring-jdbc | 3.0.5.RELEASE | |
+org.springframework | spring-orm | 3.0.5.RELEASE | |
+org.springframework | spring-oxm | 3.0.5.RELEASE | |
+org.springframework | spring-test | 3.0.5.RELEASE | |
+org.springframework | spring-tx | 3.0.5.RELEASE | |
+org.springframework | spring-web | 3.0.5.RELEASE | |
+org.springframework | spring-web | 3.0.5.RELEASE | |
+org.springframework | spring-webmvc | 3.0.5.RELEASE | |
+org.springframework.security | spring-security-acl | 3.0.5.RELEASE | |
+org.springframework.security | spring-security-config | 3.0.5.RELEASE | |
+org.springframework.security | spring-security-core | 3.0.5.RELEASE | |
+org.springframework.security | spring-security-ldap | 3.0.5.RELEASE | |
+org.springframework.security | spring-security-taglibs | 3.0.5.RELEASE | |
+org.springframework.security | spring-security-web | 3.0.5.RELEASE | |
+org.springframework.security | spring-security-web | 3.0.5.RELEASE | | test
+org.springframework.security.oauth | spring-security-oauth | 1.0.0.M2 | |
+oro | oro | 2.0.8 | | compile
+postgresql | postgresql | 9.1-901-1.jdbc4 | | runtime
+rome | rome | 1.0 | | compile
+rome | rome-fetcher | 1.0 | | compile
+struts | struts | 1.2.4 | | test
+taglibs | standard | 1.1.2 | | runtime
+xom | xom | 1.2.5 | |
 
