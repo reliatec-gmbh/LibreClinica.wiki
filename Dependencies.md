@@ -3,7 +3,7 @@
 ## List
 This is the list of libraries that are directly referenced in the pom.xml files (main, core, web) as dependencies. Transitive dependencies required by this libraries are not listed.
 
-groupId | artifactId | currently used version | latest version available | scope
+groupId | artifactId | currently<br/>used<br/>version | latest<br/>version<br/>available | scope
 ------- | ---------- | ---------------------- | ------------------------ | -----
 org.akaza.openclinica | OpenClinica-core | 3.14 | - | compile
 antlr | antlr | 2.7.6 | |
@@ -12,7 +12,7 @@ ch.qos.logback | logback-access | 1.1.2 | |
 ch.qos.logback | logback-classic | 1.1.2 | |
 ch.qos.logback | logback-core | 1.1.2 | |
 com.ecyrd.speed4j | speed4j | 0.12 | |
-com.googlecode.ehcache-spring-annotations | ehcache-spring-annotations | 1.1.3 | |
+com.googlecode.<br/>ehcache-spring-annotations | ehcache-spring-annotations | 1.1.3 | |
 com.lowagie | itext | 2.1.2 | | compile
 com.mockrunner.jdk15.jee5 | mockrunner | 0.4.2 | | test
 com.mockrunner.jdk15.jee5 | mockrunner-servlet | 0.4.2 | | test
