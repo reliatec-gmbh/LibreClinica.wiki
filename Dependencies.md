@@ -117,10 +117,10 @@ xom | xom | 1.2.5 | |
 reason: There are security issues (high and moderate severity) with versions < 1.3.3.  
 proposed update: version 1.3.3 or higher (currently 1.4)
 
-### com.mockrunner.jdk15.jee5:mockrunner
+### [com.mockrunner.jdk15.jee5:mockrunner](https://openclinica.jfrog.io/openclinica/libs-release/com/mockrunner/jdk15/jee5/mockrunner/0.4.2/)
 This lib is only available from the OC repository.<br/>
 _com.mockrunner:mockrunner_ is public available and might be an alternative.
 
-### com.mockrunner.jdk15.jee5:mockrunner-servlet
+### [com.mockrunner.jdk15.jee5:mockrunner-servlet](https://openclinica.jfrog.io/openclinica/libs-release/com/mockrunner/jdk15/jee5/mockrunner-servlet/0.4.2/)
 This lib is only available from the OC repository.<br/>
 _com.mockrunner:mockrunner-servlet_ is public available and might be an alternative.
