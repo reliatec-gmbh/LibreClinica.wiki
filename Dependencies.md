@@ -6,19 +6,19 @@ This is the list of libraries that are directly referenced in the pom.xml files 
 groupId | artifactId | currently<br/>used<br/>version | latest<br/>version<br/>available | scope
 ------- | ---------- | ---------------------- | ------------------------ | -----
 org.akaza.openclinica | OpenClinica-core | 3.14 | - | compile
-antlr | antlr | 2.7.6<br/>(Jan-2006) | replaced by<br/>org.antlr:antlr4<br/>4.7.1<br/>(Dec-2018)| compile
+antlr | antlr | 2.7.6<br/>(Jan-2006) | **replaced by**<br/>org.antlr:antlr4<br/>4.7.1<br/>(Dec-2018)| compile
 cglib | cglib-nodep | 2.1_3<br/>(Nov-2005) | 3.2.10<br/>(Dec-2018)| compile
 ch.qos.logback | logback-access | 1.1.2<br/>(Apr-2014) | 1.2.3<br/>(Mar-2017)| compile
 ch.qos.logback | logback-classic | 1.1.2<br/>(Apr-2014) | 1.2.3<br/>(Mar-2017)| compile
 ch.qos.logback | logback-core | 1.1.2<br/>(Apr-2014) | 1.2.3<br/>(Mar-2017)| compile
 com.ecyrd.speed4j | speed4j | 0.12<br/>(Oct-2011) | 0.18<br/>(Oct-2013) | compile
 com.googlecode.<br/>ehcache-spring-annotations | ehcache-spring-annotations | 1.1.3<br/>(Mar-2011) | 1.2.0<br/>(Sep-2011)| compile
-com.lowagie | itext | 2.1.2<br/>(May-2008) | replaced by<br/>com.itextpdf:itextpdf<br/>5.5.13<br/>(Jan-2018) | compile
-com.mockrunner.jdk15.jee5 | mockrunner | 0.4.2 | **available from the OC repo only** | test
-com.mockrunner.jdk15.jee5 | mockrunner-servlet | 0.4.2 | **available from the OC repo only** | test
-commons-beanutils | commons-beanutils | 1.8.0 | | runtime
-commons-beanutils | commons-beanutils-core | 1.8.3 | |
-commons-collections | commons-collections | 3.2.1 | | compile
+com.lowagie | itext | 2.1.2<br/>(May-2008) | **replaced by**<br/>com.itextpdf:itextpdf<br/>5.5.13<br/>(Jan-2018) | compile
+com.mockrunner.jdk15.jee5 | mockrunner | 0.4.2 | **available from the OC repo only**<br/>the successor might be<br/>com.mockrunner:mockrunner<br/>2.0.1<br/>(May-2018) | test
+com.mockrunner.jdk15.jee5 | mockrunner-servlet | 0.4.2 | **available from the OC repo only**<br/>the successor might be<br/>com.mockrunner:mockrunner<br/>2.0.1<br/>(May-2018) | test
+commons-beanutils | commons-beanutils | 1.8.0<br/>(Aug-2008) | 1.9.3<br/>(Sep-2016) | runtime
+commons-beanutils | commons-beanutils-core | 1.8.3<br/>(Mar-2010) | **obsolete** _This artifact was moved to: commons-beanutils:commons-beanutils_ | compile
+commons-collections | commons-collections | 3.2.1<br/>(Apr-2008) | **replaced by**<br/>org.apache.commons:commons-collections4<br/>4.3<br/>(Feb-2019)| compile
 commons-dbcp | commons-dbcp | 1.4 | |
 commons-digester | commons-digester | 1.7 | | compile
 commons-fileupload | commons-fileupload | 1.2.1<br/>(Feb-2018) | 1.4<br/>(Dec-2018)| compile
