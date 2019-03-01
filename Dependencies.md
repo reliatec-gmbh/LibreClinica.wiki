@@ -19,8 +19,8 @@ com.mockrunner.jdk15.jee5 | mockrunner-servlet | 0.4.2 | **available from the OC
 commons-beanutils | commons-beanutils | 1.8.0<br/>(Aug-2008) | 1.9.3<br/>(Sep-2016) | runtime
 commons-beanutils | commons-beanutils-core | 1.8.3<br/>(Mar-2010) | **obsolete** _This artifact was moved to: commons-beanutils:commons-beanutils_ | compile
 commons-collections | commons-collections | 3.2.1<br/>(Apr-2008) | **replaced by**<br/>org.apache.commons:commons-collections4<br/>4.3<br/>(Feb-2019)| compile
-commons-dbcp | commons-dbcp | 1.4 | |
-commons-digester | commons-digester | 1.7 | | compile
+commons-dbcp | commons-dbcp | 1.4<br/>(Feb-2010) | **replaced by**<br/>org.apache.commons:commons-dbcp2<br/>2.6.0<br/>(Feb-2019) | compile
+commons-digester | commons-digester | 1.7<br/>(Nov-2005) | **replaced by**<br/>org.apache.commons:commons-digester3<br/>3.2<br/>(Dec-2011) | compile
 commons-fileupload | commons-fileupload | 1.2.1<br/>(Feb-2018) | 1.4<br/>(Dec-2018)| compile
 commons-httpclient | commons-httpclient | 3.1 | | test
 commons-io | commons-io | 1.4 | | compile
