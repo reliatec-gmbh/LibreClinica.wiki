@@ -1,9 +1,11 @@
 # Dependencies
+
+## List
 This is the list of libraries that are directly referenced in the pom.xml files (main, core, web) as dependencies. Transitive dependencies required by this libraries are not listed.
 
 groupId | artifactId | currently used version | latest version available | scope
 ------- | ---------- | ---------------------- | ------------------------ | -----
-org.akaza.openclinica | OpenClinica-core | 3.14 | |
+org.akaza.openclinica | OpenClinica-core | 3.14 | - | compile
 antlr | antlr | 2.7.6 | |
 cglib | cglib-nodep | 2.1_3 | |
 ch.qos.logback | logback-access | 1.1.2 | |
@@ -19,7 +21,7 @@ commons-beanutils | commons-beanutils-core | 1.8.3 | |
 commons-collections | commons-collections | 3.2.1 | | compile
 commons-dbcp | commons-dbcp | 1.4 | |
 commons-digester | commons-digester | 1.7 | | compile
-commons-fileupload | commons-fileupload | 1.2.1 | | compile
+commons-fileupload | commons-fileupload | 1.2.1<br/>(Feb-2018) | 1.4<br/>(Dec-2018)| compile
 commons-httpclient | commons-httpclient | 3.1 | | test
 commons-io | commons-io | 1.4 | | compile
 commons-lang | commons-lang | 2.3 | |
@@ -110,3 +112,7 @@ struts | struts | 1.2.4 | | test
 taglibs | standard | 1.1.2 | | runtime
 xom | xom | 1.2.5 | |
 
+## necessary updates
+### [commons-fileupload:commons-fileupload](https://mvnrepository.com/artifact/commons-fileupload/commons-fileupload)
+reason: There are security issues (high and moderate severity) with versions < 1.3.3.
+proposed update: version 1.3.3 or higher (currently 1.4)
