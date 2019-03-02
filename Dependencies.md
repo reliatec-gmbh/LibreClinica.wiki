@@ -22,19 +22,19 @@ commons-collections | commons-collections | 3.2.1<br/>(Apr-2008) | **replaced by
 commons-dbcp | commons-dbcp | 1.4<br/>(Feb-2010) | **replaced by**<br/>org.apache.commons:commons-dbcp2<br/>2.6.0<br/>(Feb-2019) | compile
 commons-digester | commons-digester | 1.7<br/>(Nov-2005) | **replaced by**<br/>org.apache.commons:commons-digester3<br/>3.2<br/>(Dec-2011) | compile
 commons-fileupload | commons-fileupload | 1.2.1<br/>(Feb-2018) | 1.4<br/>(Dec-2018)| compile
-commons-httpclient | commons-httpclient | 3.1 | | test
-commons-io | commons-io | 1.4 | | compile
-commons-lang | commons-lang | 2.3 | |
-commons-math | commons-math | 1.1 | | compile
-commons-validator | commons-validator | 1.3.1 | | compile
-com.sun.jersey.contribs | jersey-spring | 1.13 | |
-com.sun.jersey | jersey-client | 1.17.1 | |
-com.sun.jersey | jersey-server | 1.17.1 | |
-httpunit | httpunit | 1.6.1 | | test
-io.dropwizard.metrics | metrics-core | 3.1.2 | |
-io.dropwizard.metrics | metrics-healthchecks | 3.1.0 | |
-io.dropwizard.metrics | metrics-jvm | 3.1.2 | |
-javassist | javassist | 3.8.0.GA | |
+commons-httpclient | commons-httpclient | 3.1<br/>(Aug-2009) | **replaced by**<br/>org.apache.httpcomponents:httpclient<br/>4.5.7<br/>(Jan-2019) | test
+commons-io | commons-io | 1.4<br/>(Jan-2008) | 2.6<br/>(Oct-2017)| compile
+commons-lang | commons-lang | 2.3<br/>(Feb-2007) | **replaced by**<br/>org.apache.commons:commons-lang3<br/>3.8.1<br/>(Sep-2018) | compile
+commons-math | commons-math | 1.1<br/>(Dec-2005) | **replaced by**<br/>org.apache.commons:commons-math3<br/>3.6.1<br/>(Mar-2016) | compile
+commons-validator | commons-validator | 1.3.1<br/>(Dec-2006) | 1.6<br/>(Feb-2017)| compile
+com.sun.jersey.contribs | jersey-spring | 1.13<br/>(Jun-2012) | 1.19.4<br/>(May-2017) | compile
+com.sun.jersey | jersey-client | 1.17.1<br/>(Feb-2013) | **replaced by**<br/>org.glassfish.jersey.core:jersey-client<br/>2.28<br/>Jan-2019 | compile
+com.sun.jersey | jersey-server | 1.17.1<br/>(Feb-2013) | **replaced by**<br/>org.glassfish.jersey.core:jersey-server<br/>2.28<br/>Jan-2019 | compile
+httpunit | httpunit | 1.6.1<br/>(Jan-2006) | **replaced by**<br/>org.httpunit:httpunit<br/>1.7.3<br/>(Sep-2018) | test
+io.dropwizard.metrics | metrics-core | 3.1.2<br/>(Apr-2015) | 4.0.5<br/>(Dec-2018) | compile
+io.dropwizard.metrics | metrics-healthchecks | 3.1.0<br/>(Sep-2014) | 4.0.5<br/>(Dec-2018) | compile
+io.dropwizard.metrics | metrics-jvm | 3.1.2<br/>(Apr-2015) | 4.0.5<br/>(Dec-2018) | compile
+javassist | javassist | 3.8.0.GA<br/>(Jul-2008) | **replaced by**<br/>org.javassist:javassist<br/>3.24.1-GA<br/>(Dec-2018) | compile
 javax.mail | mail | 1.4 | | compile
 javax.servlet | javax.servlet-api | 3.1.0 | | provided
 javax.servlet | jstl | 1.1.2 | | runtime
