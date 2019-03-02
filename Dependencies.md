@@ -35,17 +35,17 @@ io.dropwizard.metrics | metrics-core | 3.1.2<br/>(Apr-2015) | 4.0.5<br/>(Dec-201
 io.dropwizard.metrics | metrics-healthchecks | 3.1.0<br/>(Sep-2014) | 4.0.5<br/>(Dec-2018) | compile
 io.dropwizard.metrics | metrics-jvm | 3.1.2<br/>(Apr-2015) | 4.0.5<br/>(Dec-2018) | compile
 javassist | javassist | 3.8.0.GA<br/>(Jul-2008) | **replaced by**<br/>org.javassist:javassist<br/>3.24.1-GA<br/>(Dec-2018) | compile
-javax.mail | mail | 1.4 | | compile
-javax.servlet | javax.servlet-api | 3.1.0 | | provided
-javax.servlet | jstl | 1.1.2 | | runtime
-javax.servlet | servlet-api | 2.4 | | provided
-javax.servlet.jsp | jsp-api | 2.0 | | provided
-javax.transaction | transaction-api | 1.1 | |
-javax.validation | validation-api | 1.0.0.GA | |
-joda-time | joda-time | 1.6 | |
-junit | junit | 4.11 | | test
-log4jdbc | log4jdbc4 | 1.2 | |
-log4j | log4j | 1.2.14 | |
+javax.mail | mail | 1.4<br/>(May-2006) | **replaced by**<br/>javax.mail:javax.mail-api<br/>1.6.2<br/>(Aug-2018)| compile
+javax.servlet | javax.servlet-api | 3.1.0<br/>(Apr-2013) | 4.0.1<br/>(Apr-2018)| provided
+javax.servlet | jstl | 1.1.2<br/>(Nov-2005) | **replaced by**<br/>javax.servlet.jsp.jstl:jstl<br/>1.2<br/>(May-2015) | runtime
+javax.servlet | servlet-api | 2.4<br/>(Nov-2005) | **replaced by**<br/>javax.servlet:javax.servlet-api<br/>4.0.1<br/>(Apr-2018) | provided
+javax.servlet.jsp | jsp-api | 2.0<br/>(Jul-2006) | **replaced by**<br/>javax.servlet.jsp:javax.servlet.jsp-api<br/>2.3.3<br/>(Aug-2018) | provided
+javax.transaction | transaction-api | 1.1<br/>(Jan-2010) | already the latest version | compile
+javax.validation | validation-api | 1.0.0.GA<br/>(Feb-2010) | 2.0.1.Final<br/>(Dec-2017) | compile
+joda-time | joda-time | 1.6<br/>(Dec-2008) | 2.10.1<br/>(Oct-2018) | compile
+junit | junit | 4.11<br/>(Nov-2012) | **replaced by**<br/>org.junit.jupiter:junit-jupiter-api<br/>5.4.0<br/>(Feb-2019)| test
+log4jdbc | log4jdbc4 | 1.2 | **available from the OC repo only** | compile
+log4j | log4j | 1.2.14<br/>(Dec-2006) | **replaced by**<br/>org.apache.logging.log4j:log4j-core<br/>2.11.2<br/>(Feb-2019)| compile
 net.sf.ehcache | ehcache-core | 2.1.0 | | pom</type></dependency>
 net.sf.ezmorph | ezmorph | 1.0.6 | |
 net.sf.json-lib | json-lib | 2.4 | |
