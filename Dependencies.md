@@ -57,7 +57,7 @@ opensymphony | sitemesh | 2.3<br/>(Mar-2007) | 2.4.2<br/>(Apr-2009)| compile
 oracle.ojdbc14 | ojdbc14 | 10g | available from the OC repo only | compile
 org.akaza.openclinica.odm | openclinica-odm | 2.2 | 2.5<br/>available from the OC repo only | compile
 org.apache.poi | poi | 3.0.1-FINAL<br/>(Jul-2007) | 4.0.1<br/>(Dec-2018) | compile
-org.apache.ws.commons.schema | XmlSchema | 1.4.7<br/>(Sep-2010) | already the latest version | compile
+org.apache<br/>.ws.commons.schema | XmlSchema | 1.4.7<br/>(Sep-2010) | already the latest version | compile
 org.apache.xmlgraphics | fop | 1.0<br/>(Aug-2010) | 2.3<br/>(May-2018) | compile
 org.apache.xmlgraphics | xmlgraphics-commons | 1.4<br/>(Aug-2010) | 2.3<br/>(May-2018) | compile
 org.codehaus.castor | castor | 1.2<br/>(Feb-2008) | 1.4.1<br/>(May-2016)| compile
@@ -76,7 +76,7 @@ org.hibernate | hibernate-validator | 4.0.2.GA<br/>(Nov-2009) | **replaced by**<
 org.jdom | jdom | 1.1<br/>(Sep-2008) | 2.0.2<br/>(Jun-2012)| compile
 org.jmesa | jmesa | 2.4.2-oc | available from the OC repo only | compile
 org.liquibase | liquibase-core | 1.9.5<br/>(Sep-2009) | 3.6.3<br/>(Jan-2019)| compile
-org.liquibase | liquibase-plugin | 1.9.5.0<br/>(Sep-2009) | **replaced by**<br/>org.liquibase » liquibase-maven-plugin <br/>3.6.3<br/>(Jan-2019) | compile
+org.liquibase | liquibase-plugin | 1.9.5.0<br/>(Sep-2009) | **replaced by**<br/>org.liquibase:liquibase-maven-plugin <br/>3.6.3<br/>(Jan-2019) | compile
 org.mockito | mockito-all | 1.9.5<br/>(Oct-2012) | 1.10.19<br/>(Dec-2014) | test
 org.mvel | mvel2 | 2.0.19<br/>(Nov-2019) | 2.4.4.Final<br/>(Feb-2019) | compile
 org.quartz-scheduler | quartz | 1.8.6<br/>(Jan-2012) | 2.3.0<br/>(Jan-2017) | compile
@@ -95,13 +95,13 @@ org.springframework | spring-test | 3.0.5.RELEASE<br/>(Oct-2010) | 5.1.5.RELEASE
 org.springframework | spring-tx | 3.0.5.RELEASE<br/>(Oct-2010) | 5.1.5.RELEASE<br/>(Feb-2019) | compile
 org.springframework | spring-web | 3.0.5.RELEASE<br/>(Oct-2010) | 5.1.5.RELEASE<br/>(Feb-2019) | compile
 org.springframework | spring-webmvc | 3.0.5.RELEASE<br/>(Oct-2010) | 5.1.5.RELEASE<br/>(Feb-2019) | compile
-org.springframework.security | spring-security-acl | 3.0.5.RELEASE<br/>(Nov-2010) | 5.1.4.RELEASE<br/>(Feb-2019) | compile
-org.springframework.security | spring-security-config | 3.0.5.RELEASE<br/>(Nov-2010) | 5.1.4.RELEASE<br/>(Feb-2019) | compile
-org.springframework.security | spring-security-core | 3.0.5.RELEASE<br/>(Nov-2010) | 5.1.4.RELEASE<br/>(Feb-2019) | compile
-org.springframework.security | spring-security-ldap | 3.0.5.RELEASE<br/>(Nov-2010) | 5.1.4.RELEASE<br/>(Feb-2019) | compile
-org.springframework.security | spring-security-taglibs | 3.0.5.RELEASE<br/>(Nov-2010) | 5.1.4.RELEASE<br/>(Feb-2019) | compile
-org.springframework.security | spring-security-web | 3.0.5.RELEASE<br/>(Nov-2010) | 5.1.4.RELEASE<br/>(Feb-2019) | compile
-org.springframework.security.oauth | spring-security-oauth | 1.0.0.M2<br/>(Nov-2011)<br/>available from the jboss.org repository only | 2.3.5.RELEASE<br/>(Feb-2019)| compile
+org.springframework<br/>.security | spring-security-acl | 3.0.5.RELEASE<br/>(Nov-2010) | 5.1.4.RELEASE<br/>(Feb-2019) | compile
+org.springframework<br/>.security | spring-security-config | 3.0.5.RELEASE<br/>(Nov-2010) | 5.1.4.RELEASE<br/>(Feb-2019) | compile
+org.springframework<br/>.security | spring-security-core | 3.0.5.RELEASE<br/>(Nov-2010) | 5.1.4.RELEASE<br/>(Feb-2019) | compile
+org.springframework<br/>.security | spring-security-ldap | 3.0.5.RELEASE<br/>(Nov-2010) | 5.1.4.RELEASE<br/>(Feb-2019) | compile
+org.springframework<br/>.security | spring-security-taglibs | 3.0.5.RELEASE<br/>(Nov-2010) | 5.1.4.RELEASE<br/>(Feb-2019) | compile
+org.springframework<br/>.security | spring-security-web | 3.0.5.RELEASE<br/>(Nov-2010) | 5.1.4.RELEASE<br/>(Feb-2019) | compile
+org.springframework<br/>.security.oauth | spring-security-oauth | 1.0.0.M2<br/>(Nov-2011)<br/>available from the jboss.org repository only | 2.3.5.RELEASE<br/>(Feb-2019)| compile
 oro | oro | 2.0.8<br/>(Nov-2005) | already the latest version | compile
 postgresql | postgresql | 9.1-901-1.jdbc4<br/>(Dec-2011) | **replaced by**<br/>org.postgresq:postgresql<br/>42.2.5<br/>(Aug-2018)| runtime
 rome | rome | 1.0<br/>(May-2010) | **replaced by**<br/>com.rometools:rome<br/>1.12.0<br/>(Dec-2018) | compile
