@@ -46,45 +46,45 @@ joda-time | joda-time | 1.6<br/>(Dec-2008) | 2.10.1<br/>(Oct-2018) | compile
 junit | junit | 4.11<br/>(Nov-2012) | **replaced by**<br/>org.junit.jupiter:junit-jupiter-api<br/>5.4.0<br/>(Feb-2019)| test
 log4jdbc | log4jdbc4 | 1.2 | **available from the OC repo only** | compile
 log4j | log4j | 1.2.14<br/>(Dec-2006) | **replaced by**<br/>org.apache.logging.log4j:log4j-core<br/>2.11.2<br/>(Feb-2019)| compile
-net.sf.ehcache | ehcache-core | 2.1.0 | | pom</type></dependency>
-net.sf.ezmorph | ezmorph | 1.0.6 | |
-net.sf.json-lib | json-lib | 2.4 | |
-net.sf.saxon | saxon | 8.7 | |
-net.sf.saxon | saxon-dom | 8.7 | |
-net.sourceforge.jexcelapi | jxl | 2.6.10 | | compile
-net.sourceforge.pjl-comp-filter | pjl-comp-filter | 1.6.4 | |
-opensymphony | sitemesh | 2.3 | |
-oracle.ojdbc14 | ojdbc14 | 10g | |
-org.akaza.openclinica.odm | openclinica-odm | 2.2 | |
-org.apache.poi | poi | 3.0.1-FINAL | | compile
-org.apache.ws.commons.schema | XmlSchema | 1.4.7 | |
-org.apache.xmlgraphics | fop | 1.0 | |
-org.apache.xmlgraphics | xmlgraphics-commons | 1.4 | |
-org.codehaus.castor | castor | 1.2 | |
-org.codehaus.castor | castor-core | 1.3.3 | |
-org.codehaus.castor | castor-xml | 1.3.1 | |
-org.codehaus.jackson | jackson-core-asl | 1.5.3 | |
-org.codehaus.jackson | jackson-core-lgpl | 1.8.1 | |
-org.codehaus.jackson | jackson-mapper-asl | 1.5.3 | |
-org.codehaus.jackson | jackson-mapper-lgpl | 1.8.1 | |
-org.codehaus.janino | janino | 2.7.5 | |
-org.dbunit | dbunit | 2.4.9 | | test
-org.freemarker | freemarker | 2.3.19 | |
-org.hibernate | hibernate-annotations | 3.5.1-Final | |
-org.hibernate | hibernate-core | 3.5.1-Final | |
-org.hibernate | hibernate-validator | 4.0.2.GA | |
-org.jdom | jdom | 1.1 | | compile
-org.jmesa | jmesa | 2.4.2-oc | |
-org.liquibase | liquibase-core | 1.9.5 | |
-org.liquibase | liquibase-plugin | 1.9.5.0 | |
-org.mockito | mockito-all | 1.9.5 | | test
-org.mvel | mvel2 | 2.0.19 | |
-org.quartz-scheduler | quartz | 1.8.6 | |
-org.quartz-scheduler | quartz-oracle | 1.8.6 | |
-org.slf4j | jcl-over-slf4j | 1.7.6 | | runtime
-org.slf4j | jul-to-slf4j | 1.7.6 | |
-org.slf4j | slf4j-api | 1.7.6 | |
-org.slf4j | slf4j-log4j12 | 1.7.6 | | test
+net.sf.ehcache | ehcache-core | 2.1.0<br/>(May-2010) | **replaced by**<br/>net.sf.ehcache:ehcache<br/>org.ehcache:ehcache<br/>3.7.0<br/>(Feb-2019) | compile
+net.sf.ezmorph | ezmorph | 1.0.6<br/>(Dec-2008) | already the latest version | compile
+net.sf.json-lib | json-lib | 2.4<br/>(Dec-2010) | already the latest version | compile
+net.sf.saxon | saxon | 8.7<br/>(Apr-2006) | already the latest version | compile
+net.sf.saxon | saxon-dom | 8.7<br/>(Apr-2006) | already the latest version | compile
+net.sourceforge.jexcelapi | jxl | 2.6.10<br/>(Sep-2009) | 2.6.12<br/>(May-2011)| compile
+net.sourceforge.pjl-comp-filter | pjl-comp-filter | 1.6.4<br/>(Feb-2007) | 1.7<br/>(Oct-2011) | compile
+opensymphony | sitemesh | 2.3<br/>(Mar-2007) | 2.4.2<br/>(Apr-2009)| compile
+oracle.ojdbc14 | ojdbc14 | 10g | available from the OC repo only | compile
+org.akaza.openclinica.odm | openclinica-odm | 2.2 | 2.5<br/>available from the OC repo only | compile
+org.apache.poi | poi | 3.0.1-FINAL<br/>(Jul-2007) | 4.0.1<br/>(Dec-2018) | compile
+org.apache.ws.commons.schema | XmlSchema | 1.4.7<br/>(Sep-2010) | already the latest version | compile
+org.apache.xmlgraphics | fop | 1.0<br/>(Aug-2010) | 2.3<br/>(May-2018) | compile
+org.apache.xmlgraphics | xmlgraphics-commons | 1.4<br/>(Aug-2010) | 2.3<br/>(May-2018) | compile
+org.codehaus.castor | castor | 1.2<br/>(Feb-2008) | 1.4.1<br/>(May-2016)| compile
+org.codehaus.castor | castor-core | 1.3.3<br/>(Dec-2013) | 1.4.1<br/>(May-2016) | compile
+org.codehaus.castor | castor-xml | 1.3.1<br/>(Jan-2010) | 1.4.1<br/>(May-2016) | compile
+org.codehaus.jackson | jackson-core-asl | 1.5.3<br/>(May-2010) | **replaced by**<br/>com.fasterxml.jackson.core:jackson-core<br/>2.9.8<br/>(Dec-2018) | compile
+org.codehaus.jackson | jackson-core-lgpl | 1.8.1<br/>(May-2011) | **replaced by**<br/>com.fasterxml.jackson.core:jackson-core<br/>2.9.8<br/>(Dec-2018) | compile
+org.codehaus.jackson | jackson-mapper-asl | 1.5.3<br/>(May-2010) | **replaced by**<br/>com.fasterxml.jackson.core:jackson-databind<br/>2.9.8<br/>(Dec-2018) | compile
+org.codehaus.jackson | jackson-mapper-lgpl | 1.8.1<br/>(May-2011) | **replaced by**<br/>com.fasterxml.jackson.core:jackson-databind<br/>2.9.8<br/>(Dec-2018) | compile
+org.codehaus.janino | janino | 2.7.5<br/>(Jul-2014) | 3.0.12<br/>/Jan-2019) | compile
+org.dbunit | dbunit | 2.4.9<br/>(Sep-2012) | 2.6.0<br/>(Oct-2018) | test
+org.freemarker | freemarker | 2.3.19<br/>(Mar-2012) | 2.3.28<br/>(Mar-2018) | compile
+org.hibernate | hibernate-annotations | 3.5.1-Final<br/>(Apr-2010) | 3.5.6-Final<br/>(Sep-2010)<br/>potentially obsolete | compile
+org.hibernate | hibernate-core | 3.5.1-Final<br/>(Apr-2010) | 5.4.1.Final<br/>(Jan-2019) | compile
+org.hibernate | hibernate-validator | 4.0.2.GA<br/>(Nov-2009) | **replaced by**<br/>org.hibernate.validator:hibernate-validator<br/>6.0.15.Final<br/>(Feb-2019) | compile
+org.jdom | jdom | 1.1<br/>(Sep-2008) | 2.0.2<br/>(Jun-2012)| compile
+org.jmesa | jmesa | 2.4.2-oc | available from the OC repo only | compile
+org.liquibase | liquibase-core | 1.9.5<br/>(Sep-2009) | 3.6.3<br/>(Jan-2019)| compile
+org.liquibase | liquibase-plugin | 1.9.5.0<br/>(Sep-2009) | **replaced by**<br/>org.liquibase » liquibase-maven-plugin <br/>3.6.3<br/>(Jan-2019) | compile
+org.mockito | mockito-all | 1.9.5<br/>(Oct-2012) | 1.10.19<br/>(Dec-2014) | test
+org.mvel | mvel2 | 2.0.19<br/>(Nov-2019) | 2.4.4.Final<br/>(Feb-2019) | compile
+org.quartz-scheduler | quartz | 1.8.6<br/>(Jan-2012) | 2.3.0<br/>(Jan-2017) | compile
+org.quartz-scheduler | quartz-oracle | 1.8.6<br/>(Jan-2012) | 2.1.7<br/>(Mar-2013) | compile
+org.slf4j | jcl-over-slf4j | 1.7.6<br/>(Feb-2006) | 1.7.26<br/>(Feb-2019) | runtime
+org.slf4j | jul-to-slf4j | 1.7.6<br/>(Feb-2014) | 1.7.26<br/>(Feb-2019) | compile
+org.slf4j | slf4j-api | 1.7.6<br/>(Feb-2014) | 1.7.26<br/>(Feb-2019) | compile
+org.slf4j | slf4j-log4j12 | 1.7.6<br/>(Feb-2014) | 1.7.26<br/>(Feb-2019) | test
 org.springframework | spring-aop | 3.0.5.RELEASE | |
 org.springframework | spring-aspects | 3.0.5.RELEASE | |
 org.springframework | spring-context | 3.0.5.RELEASE | |
