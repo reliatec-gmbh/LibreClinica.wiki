@@ -85,32 +85,30 @@ org.slf4j | jcl-over-slf4j | 1.7.6<br/>(Feb-2006) | 1.7.26<br/>(Feb-2019) | runt
 org.slf4j | jul-to-slf4j | 1.7.6<br/>(Feb-2014) | 1.7.26<br/>(Feb-2019) | compile
 org.slf4j | slf4j-api | 1.7.6<br/>(Feb-2014) | 1.7.26<br/>(Feb-2019) | compile
 org.slf4j | slf4j-log4j12 | 1.7.6<br/>(Feb-2014) | 1.7.26<br/>(Feb-2019) | test
-org.springframework | spring-aop | 3.0.5.RELEASE | |
-org.springframework | spring-aspects | 3.0.5.RELEASE | |
-org.springframework | spring-context | 3.0.5.RELEASE | |
-org.springframework | spring-jdbc | 3.0.5.RELEASE | |
-org.springframework | spring-orm | 3.0.5.RELEASE | |
-org.springframework | spring-oxm | 3.0.5.RELEASE | |
-org.springframework | spring-test | 3.0.5.RELEASE | |
-org.springframework | spring-tx | 3.0.5.RELEASE | |
-org.springframework | spring-web | 3.0.5.RELEASE | |
-org.springframework | spring-web | 3.0.5.RELEASE | |
-org.springframework | spring-webmvc | 3.0.5.RELEASE | |
-org.springframework.security | spring-security-acl | 3.0.5.RELEASE | |
-org.springframework.security | spring-security-config | 3.0.5.RELEASE | |
-org.springframework.security | spring-security-core | 3.0.5.RELEASE | |
-org.springframework.security | spring-security-ldap | 3.0.5.RELEASE | |
-org.springframework.security | spring-security-taglibs | 3.0.5.RELEASE | |
-org.springframework.security | spring-security-web | 3.0.5.RELEASE | |
-org.springframework.security | spring-security-web | 3.0.5.RELEASE | | test
-org.springframework.security.oauth | spring-security-oauth | 1.0.0.M2 | |
-oro | oro | 2.0.8 | | compile
-postgresql | postgresql | 9.1-901-1.jdbc4 | | runtime
-rome | rome | 1.0 | | compile
-rome | rome-fetcher | 1.0 | | compile
-struts | struts | 1.2.4 | | test
-taglibs | standard | 1.1.2 | | runtime
-xom | xom | 1.2.5 | |
+org.springframework | spring-aop | 3.0.5.RELEASE<br/>(Oct-2010) | 5.1.5.RELEASE<br/>(Feb-2019) | compile
+org.springframework | spring-aspects | 3.0.5.RELEASE<br/>(Oct-2010) | 5.1.5.RELEASE<br/>(Feb-2019) | compile
+org.springframework | spring-context | 3.0.5.RELEASE<br/>(Oct-2010) | 5.1.5.RELEASE<br/>(Feb-2019) | compile
+org.springframework | spring-jdbc | 3.0.5.RELEASE<br/>(Oct-2010) | 5.1.5.RELEASE<br/>(Feb-2019) | compile
+org.springframework | spring-orm | 3.0.5.RELEASE<br/>(Oct-2010) | 5.1.5.RELEASE<br/>(Feb-2019) | compile
+org.springframework | spring-oxm | 3.0.5.RELEASE<br/>(Oct-2010) | 5.1.5.RELEASE<br/>(Feb-2019) | compile
+org.springframework | spring-test | 3.0.5.RELEASE<br/>(Oct-2010) | 5.1.5.RELEASE<br/>(Feb-2019) | compile
+org.springframework | spring-tx | 3.0.5.RELEASE<br/>(Oct-2010) | 5.1.5.RELEASE<br/>(Feb-2019) | compile
+org.springframework | spring-web | 3.0.5.RELEASE<br/>(Oct-2010) | 5.1.5.RELEASE<br/>(Feb-2019) | compile
+org.springframework | spring-webmvc | 3.0.5.RELEASE<br/>(Oct-2010) | 5.1.5.RELEASE<br/>(Feb-2019) | compile
+org.springframework.security | spring-security-acl | 3.0.5.RELEASE<br/>(Nov-2010) | 5.1.4.RELEASE<br/>(Feb-2019) | compile
+org.springframework.security | spring-security-config | 3.0.5.RELEASE<br/>(Nov-2010) | 5.1.4.RELEASE<br/>(Feb-2019) | compile
+org.springframework.security | spring-security-core | 3.0.5.RELEASE<br/>(Nov-2010) | 5.1.4.RELEASE<br/>(Feb-2019) | compile
+org.springframework.security | spring-security-ldap | 3.0.5.RELEASE<br/>(Nov-2010) | 5.1.4.RELEASE<br/>(Feb-2019) | compile
+org.springframework.security | spring-security-taglibs | 3.0.5.RELEASE<br/>(Nov-2010) | 5.1.4.RELEASE<br/>(Feb-2019) | compile
+org.springframework.security | spring-security-web | 3.0.5.RELEASE<br/>(Nov-2010) | 5.1.4.RELEASE<br/>(Feb-2019) | compile
+org.springframework.security.oauth | spring-security-oauth | 1.0.0.M2<br/>(Nov-2011)<br/>available from the jboss.org repository only | 2.3.5.RELEASE<br/>(Feb-2019)| compile
+oro | oro | 2.0.8<br/>(Nov-2005) | already the latest version | compile
+postgresql | postgresql | 9.1-901-1.jdbc4<br/>(Dec-2011) | **replaced by**<br/>org.postgresq:postgresql<br/>42.2.5<br/>(Aug-2018)| runtime
+rome | rome | 1.0<br/>(May-2010) | **replaced by**<br/>com.rometools:rome<br/>1.12.0<br/>(Dec-2018) | compile
+rome | rome-fetcher | 1.0(May-2010) | **replaced by**<br/>com.rometools:rome-fetcher<br/>1.12.0<br/>(Dec-2018) | compile
+struts | struts | 1.2.4<br/>(Nov-2005) | **replaced by**<br/>org.apache.struts:struts2-core<br/>2.5.20<br/>(Jan-2019) | test
+taglibs | standard | 1.1.2<br/>(Nov-2005) | **replaced by**<br/>org.apache.taglibs:taglibs-standard-impl<br/>1.2.5<br/>(May-2015) | runtime
+xom | xom | 1.2.5<br/>(May-2010) | 1.3.0<br/>(Feb-2019)<br/>**replaced by**<br/>com.io7m.xom:xom<br/>1.2.10<br/>(Oct-2013) | compile
 
 ## necessary updates
 ### [commons-fileupload:commons-fileupload](https://mvnrepository.com/artifact/commons-fileupload/commons-fileupload)
