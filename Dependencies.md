@@ -1,7 +1,7 @@
 # Dependencies
 
 ## List
-This is the list of libraries that are directly referenced in the pom.xml files (main, core, web) as dependencies. Transitive dependencies required by this libraries are not listed.
+This is the list of libraries that are directly referenced in the pom.xml files (main, core, web) as dependencies for the original OpenClinica version 3.14. Transitive dependencies required by this libraries are not listed.
 
 groupId | artifactId | currently<br/>used<br/>version | latest<br/>version<br/>available | scope
 ------- | ---------- | ---------------------- | ------------------------ | -----
