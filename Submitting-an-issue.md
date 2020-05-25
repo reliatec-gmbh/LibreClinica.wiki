@@ -10,3 +10,6 @@ If you have searched the existing issues and you are still convinced that you ha
 * describe the steps that must be taken to reproduce the bug: be as precise as possible, for example "click on subject-matrix; select a study-subject by clicking on the magnifier-icon; you are now in view-study-subject; in the left toolbar, click on the collapse-icon for icon-key"
 * describe the result: "the icons disappear and there's no option to get them back"
 * describe the expected result, the correct outcome: "the icons should disappear and the title 'Icon Key' should still be visible, plus the expand-icon, so that the cons can be shown again
+"  
+
+Please keep in mind that the smaller the issue the faster it gets done. So there should be a separate issue for each bug.
