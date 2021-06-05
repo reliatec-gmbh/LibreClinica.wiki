@@ -7,3 +7,4 @@ Here are some candidates for retirement:
 * WEB-INF/jsp/include/breadcrumb.jsp
 * WEB-INF/jsp/include/showTerms.jsp
 * WEB-INF/jsp/include/sidebar.jsp
+* WEB-INF/jsp/include/userbox-inactive.jsp
