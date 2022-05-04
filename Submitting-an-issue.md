@@ -1,9 +1,9 @@
 So you have discovered a bug in LibreClinica and you want to report it: what steps should you take?  
 
-To report a bug by creating a new issue, first of all you must have a github-account. Now go to the [issues-tab](https://github.com/reliatec-gmbh/LibreClinica/issues) of LibreClinica and make sure that noone else has already submitted the same issue.  
+To report a bug by creating a new issue, first of all you must have a github-account. Now go to the [issues-tab](https://github.com/reliatec-gmbh/LibreClinica/issues) of LibreClinica and make sure that no one else has already submitted the same issue.  
 If you find that your issue has already been described by someone else, feel free to add comments to that issue, if you think that will help diagnose or solve the problem.
 
-If you have searched the existing issues and you are still convinced that you have found a new one, create a new issue enter the following:
+If you have searched the existing issues and you are still convinced that you have found a new one, create a new issue and enter the following:
 * give a short description of your LibreClinica-configuration: ideally this would include your operating system plus version, jdk-version, tomcat-version, postgresql-version and (of course) LibreClinica-version.
 * give a short description of the bug: for example "there is no expand-icon in for the icon-key-part in the left toolbar for view-study-subject"
 * describe the requirements to reproduce the bug: for example "for this bug you need a study with at least one subject"
