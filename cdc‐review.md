@@ -22,6 +22,8 @@
 `web/src/main/webapp/WEB-INF/pages-servlet.xml`
 `web/src/main/webapp/WEB-INF/web.xml`
 
+we should also compare with huter because they actually have this running with real Keycloak and somehow I think the approach there could teach us something
+
 ## Meddra coding
 
 `web/src/main/resources/org/akaza/openclinica/i18n/meddra.properties`
