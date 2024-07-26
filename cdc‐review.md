@@ -6,7 +6,7 @@
 - odm - committed was again all generated classes for odm module (this is also something we do not want)
 - actually those odm module classes seem to be the majority of changed code (did not really change, these are static files that normally can get generated during build and packed into jar)
 - updated jmesa library (2.5.3) (interesting) we should have a look on that (`web/src/main/java/org/akaza/openclinica/control/AbstractTableFactory.java`)
-- jquery life patching on ServletViews, was this way to move to new jquery?
+- jquery live patching on ServletViews, was this way to move to new jquery?
 - different study site statistics (I guess from randomisation perspective)
 - forcing email uniqueness for user account (this not sure if we want)
 
