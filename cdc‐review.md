@@ -1,3 +1,5 @@
+This page cdc-review pertains to branch [lc-cdc](https://github.com/reliatec-gmbh/LibreClinica/tree/lc-cdc) which holds extensions to LibreClinica done within in a project, some of which shall be incorporated to the LibreClinica community version.
+
 - DB scheme versioning need to be changed/ does not correspond to our release cycle
 - I have seen some parameters hard-coded in config xml file which some actually be taken dynamically from properties
 - there are new places with print out directly to console (this we don't want, everything should be properly logged)
