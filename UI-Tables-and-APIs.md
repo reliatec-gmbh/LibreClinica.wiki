@@ -20,4 +20,4 @@ proposal (e.g. datatables specific APIs or htmx specific APIs).
 
 `/api/ui/htmlx/*`
 
-Those would have to be configured similar to `rest` or `rest2` to use user session for authentication.
+Those would have to be configured similar to `rest` or `rest2` to use user session for authentication. However for API code itself services in `/pages/auth/api` look more modern and that style would be also better to use.
