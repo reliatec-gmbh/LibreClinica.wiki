@@ -8,13 +8,15 @@ This is proposal document with intent to remove jmesa library used for server si
 * `/rest2/*` : pform - user session
 * `/rest/*` : restfull URLs - user session
 
-## New new UI REST APIs proposal (e.g. datatables specific APIs or htmx specific APIs)
+## New UI REST APIs 
 
-endpoint for each view that needs tabular data e.g.
+proposal (e.g. datatables specific APIs or htmx specific APIs).
+
+* endpoint for each view that needs tabular data e.g.
 
 `/api/ui/datatables/managestudy/studies`
 
-or
+* endpoint for htmx
 
 `/api/ui/htmlx/*`
 
