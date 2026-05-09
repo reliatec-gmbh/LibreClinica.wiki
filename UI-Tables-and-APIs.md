@@ -1,6 +1,6 @@
 # Request For Comment (Tables and APIs)
 
-This is proposal document with intent to remove jmesa library used for server side table generation and replace it with something that is more maintainable. Currently jmesa is one of the stopper that prevent the switch to from javaee to jakarta. The replacement will need to likely use new REST endpoints to fetch data or views from server to present to the client. It should be UI only specific API, not intended for third party system integration
+This is proposal document with intent to remove jmesa library used for server side table generation and replace it with something that is more maintainable. Currently jmesa is one of the stopper that prevent the switch to from javax to jakarta namespace with newer java versions. The replacement will need to likely use new REST endpoints to fetch data or views from server to present to the client. It should be UI only specific API, not intended for third party system integration
 
 ## Current REST APIs
 
