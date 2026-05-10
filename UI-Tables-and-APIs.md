@@ -26,7 +26,7 @@ uses jersey spring servlet. Code is present in `web/src/main/java/org/akaza/open
 
 ### SpringController pages - servlet
 
-* `/pages/*` : user session
+* url-pattern: `/pages/*` - user session
 
 uses spring DispatcherServlet. This handle also requests origination from GUI. Not strictly web services only. It is the newest addition, where newer GUI views are using these controllers. And some of user session bound web services are also defined as controllers.
 
@@ -34,7 +34,7 @@ uses spring DispatcherServlet. This handle also requests origination from GUI. N
 
 Endpoints that allow apiKey based authentication, for third party application integration.
 
-* `/pages/auth/api/*` : ApiSecurityFilter - ApiKey
+* url-pattern: `/pages/auth/api/*` - ApiSecurityFilter - ApiKey
 
 `core/src/main/java/org/akaza/openclinica/web/filter/ApiSecurityFilter`. Configured in `core/src/main/resources/org/akaza/openclinica/applicationContext-core-security.xml`.
 
