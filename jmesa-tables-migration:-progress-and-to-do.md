@@ -42,7 +42,7 @@ In order to proceed *as quickly as possible* towards a jmesa-free codebase, we a
 
 Both measures 1 and 2 imply that, initially, some suboptimal features or (occasionally) even bugs of the old tables may be transferred to the new tables. This is intentional and, to some degree, acceptable in view of the primary goal, i.e., the quick removal of the jmesa library. However, these problems must be dealt with as soon as possible when the migration is completed (at that point there will be, for example, no constraints due to the coexistence with jmesa).
 
-The following to-do list is to keep track of such issues, as well as other table-related issues whose implementation is deferred.
+The following to-do list is to keep track of such preexisting issues, as well as other issues whose implementation is deferred.
 
 ### To-do list
 
