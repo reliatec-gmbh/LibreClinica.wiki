@@ -1,22 +1,76 @@
-| # | Table (short name)                                           | Factory class                                                                                      | Assigned to  | Progress    | To do list                                            | Including page<br>(URL suffix)                                       |
-|---|--------------------------------------------------------------|----------------------------------------------------------------------------------------------------|--------------|-------------|------------------------------------------------------|----------------------------------------------------------------------|
-| 0 | `userLogins` *(already migrated — reference case)*           | `AuditUserLoginTableFactory`                                                                       | @constructum | implemented | - better timestamp validation<br>- localisation |  `/AuditUserActivity`                                                |
-| 1 | `findSubjects`                                                       | `ListStudySubjectTableFactory`                                                                     | @constructum | implemented<br>(Subject Matrix 1)     | - possibly layout (when many columns present) |  `/ListStudySubjects`<br>`/MainMenu`<br>`/ChangeStudy`               |
-| 2 | `listDiscNotes`                                              | `ListDiscNotesSubjectTableFactory`                                                                 | —            | **do not implement**   | —                                                    |  `/ListDiscNotesSubjectServlet`<br>*(unreachable: probably dead code)* |
-| 3 | `studyAuditLogs`                                             | `StudyAuditLogTableFactory`                                                                        |              |             |                                                      |  `/StudyAuditLog`                                                    |
-| 4 | `listNotes`                                                  | `ListNotesTableFactory`                                                                            | @constructum | next one to be started |                                                      |  `/ViewNotes`                                                        |
-| 5 | `ruleAssignments`                                            | `ViewRuleAssignmentTableFactory`                                                                   |              |             |                                                      |  `/ViewRuleAssignment`                                               |
-| 6 | `listEventsForSubject`                                       | `ListEventsForSubjectTableFactory`                                                                 | @constructum | started<br>(Subject Matrix 2)  |                                                      |  `/ListEventsForSubjects?defId=...`                                  |
-| 7 | `listSubjects` (admin)                                       | `ListStudySubjectTableFactory`                                                                     |              |             |                                                      |  `/ListSubject`                                                      |
-| 8 | `listDiscNotesForCRF`                                        | `ListDiscNotesForCRFTableFactory`                                                                  |              |             |                                                      |  `/ListDiscNotesForCRFServlet?defId=...`                             |
-| 9 | `studyStatistics`                                            | `StudyStatisticsTableFactory`                                                                      |              |             |                                                      |  `/MainMenu`<br>`/ChangeStudy`                                       |
-| 10 | `studySiteStatistics`                                       | `SiteStatisticsTableFactory`                                                                       |              |             |                                                      |  `/MainMenu`<br>`/ChangeStudy`                                       |
-| 11 | `studySubjectStatusStatistics`                              | `StudySubjectStatusStatisticsTableFactory`                                                         |              |             |                                                      |  `/MainMenu`<br>`/ChangeStudy`                                       |
-| 12 | `subjectEventStatusStatistics`                              | `EventStatusStatisticsTableFactory`                                                                |              |             |                                                      |  `/MainMenu`<br>`/ChangeStudy`                                       |
-| 13 | `scheduledJobs`                                             | `ScheduledJobTableFactory`                                                                         |              |             |                                                      |  `/pages/listCurrentScheduledJobs`                                   |
-| 14 | `databaseChangeLogs` *(inline)*                             | *No factory class. Built inline in method*<br>`AuditDatabaseServlet`<br>`.renderAuditDatabaseTable(...)` |              |             |                                                      |  `/AuditDatabase`                                                    |
-| 15 | `studies` *(inline)*                                        | *No factory class. Built inline in method*<br>`ViewCRFServlet`<br>`.renderStudiesTable(...)`             |              |             |                                                      |  `/ViewCRF?crfId=...`                                                |
-| 16 | `sdv` *(inline)*<br>"View by Event CRF" tab                 | *No factory class. Built inline in method*<br>`SDVUtil`<br>`.renderEventCRFTableWithLimit(...)`          |              |             |                                                      |  `/pages/viewAllSubjectSDVtmp?studyId=...`                           |
-| 17 | `sdv` *(inline)*<br>"View by Study Subject ID" (isolated)   | *No factory class. Built inline in method*<br>`SDVUtil`<br>`.renderSubjectsTableWithLimit(...)`          |              |             |                                                      |  `/pages/viewAllSubjectSDV?studyId=...&studySubjectId=...`           |
-| 18 | `sdv` *(inline)*<br>—                                       | *No factory class. Built inline in method*<br>`SDVUtil`<br>`.renderSubjectsAggregateTable(...)`          | —            | **do not implement**   | —                                                      |  *(no page, probably dead code)*                                     |
-| 19 | `s_sdv`<br>"View by Study Subject ID" tab                   | `SubjectIdSDVFactory`                                                                              |              |             |                                                      |  `/pages/viewSubjectAggregate?studyId=...`                           |
+| # | Table (short name)                                        | Including page<br>(URL suffix) | Progress | Factory class |
+|---|-----------------------------------------------------------|---|---|---|
+| 0 | `userLogins` *(already migrated — reference case)*        | `/AuditUserActivity` | implemented | `AuditUserLoginTableFactory` |
+| 1 | `findSubjects`<br>(Subject Matrix table 1)                | `/ListStudySubjects`<br>`/MainMenu`<br>`/ChangeStudy` | implemented | `ListStudySubjectTableFactory` |
+| 2 | `listDiscNotes`                                           | `/ListDiscNotesSubjectServlet`<br>*(unreachable: probably dead code)* | **do not implement** | `ListDiscNotesSubjectTableFactory` |
+| 3 | `studyAuditLogs`                                          | `/StudyAuditLog` |  | `StudyAuditLogTableFactory` |
+| 4 | `listNotes`                                               | `/ViewNotes` | next one to be started | `ListNotesTableFactory` |
+| 5 | `ruleAssignments`                                         | `/ViewRuleAssignment` |  | `ViewRuleAssignmentTableFactory` |
+| 6 | `listEventsForSubject`<br>(Subject Matrix table 2)        | `/ListEventsForSubjects?defId=...` | started | `ListEventsForSubjectTableFactory` |
+| 7 | `listSubjects` (admin)                                    | `/ListSubject` |  | `ListStudySubjectTableFactory` |
+| 8 | `listDiscNotesForCRF`                                     | `/ListDiscNotesForCRFServlet?defId=...` |  | `ListDiscNotesForCRFTableFactory` |
+| 9 | `studyStatistics`                                         | `/MainMenu`<br>`/ChangeStudy` |  | `StudyStatisticsTableFactory` |
+| 10 | `studySiteStatistics`                                     | `/MainMenu`<br>`/ChangeStudy` |  | `SiteStatisticsTableFactory` |
+| 11 | `studySubjectStatusStatistics`                            | `/MainMenu`<br>`/ChangeStudy` |  | `StudySubjectStatusStatisticsTableFactory` |
+| 12 | `subjectEventStatusStatistics`                            | `/MainMenu`<br>`/ChangeStudy` |  | `EventStatusStatisticsTableFactory` |
+| 13 | `scheduledJobs`                                           | `/pages/listCurrentScheduledJobs` |  | `ScheduledJobTableFactory` |
+| 14 | `databaseChangeLogs` *(inline)*                           | `/AuditDatabase` |  | *No factory class. Built inline in method*<br>`AuditDatabaseServlet`<br>`.renderAuditDatabaseTable(...)` |
+| 15 | `studies` *(inline)*                                      | `/ViewCRF?crfId=...` |  | *No factory class. Built inline in method*<br>`ViewCRFServlet`<br>`.renderStudiesTable(...)` |
+| 16 | `sdv` *(inline)*<br>"View by Event CRF" tab               | `/pages/viewAllSubjectSDVtmp?studyId=...` |  | *No factory class. Built inline in method*<br>`SDVUtil`<br>`.renderEventCRFTableWithLimit(...)` |
+| 17 | `sdv` *(inline)*<br>"View by Study Subject ID" (isolated) | `/pages/viewAllSubjectSDV?studyId=...&studySubjectId=...` |  | *No factory class. Built inline in method*<br>`SDVUtil`<br>`.renderSubjectsTableWithLimit(...)` |
+| 18 | `sdv` *(inline)*<br>—                                     | *(no page, probably dead code)* | **do not implement** | *No factory class. Built inline in method*<br>`SDVUtil`<br>`.renderSubjectsAggregateTable(...)` |
+| 19 | `s_sdv`<br>"View by Study Subject ID" tab                 | `/pages/viewSubjectAggregate?studyId=...` |  | `SubjectIdSDVFactory` |
+
+
+## Migration strategy & to-do list
+
+### Migration strategy
+
+The purpose of the "jmesa replacement" project is
+
+- primarily, to remove the legacy jmesa library from the codebase, as this library is blocking the whole LibreClinica project to move to newer Java versions (e.g., Java 11 to 17): to achieve this, all jmesa-based tables must be rewritten without using jmesa;
+
+- secondarily, along the way, to improve and modernise the functionality and design of the tables.
+
+For the sake of a gradual and safe migration and for a limited period of time, the old jmesa tables will coexist with the new "LCTable library"-based tables.
+
+In order to proceed *as quickly as possible* towards a jmesa-free codebase, we aim to carry out the migration with the smallest possible amount of rewriting:
+
+1. existing code not directly related to table rendering, e.g. code for fetching the data to be displayed from the DB or for sorting and filtering this data, will be used without modification by the new tables;
+
+2. the new tables will largely replicate the functionality and design of the old tables.
+
+Both measures 1 and 2 imply that, initially, some suboptimal features or (occasionally) even bugs of the old tables may be transferred to the new tables. This is intentional and, to some degree, acceptable in view of the primary goal, i.e., the quick removal of the jmesa library. However, these problems must be dealt with as soon as possible when the migration is completed (at that point there will be, for example, no constraints due to the coexistence with jmesa).
+
+The following to-do list is to keep track of such issues, as well as other table-related issues whose implementation is deferred.
+
+### To-do list
+
+#### 0. `"userLogins"`
+
+1. improve client-side timestamp validation (to be more understandable and maintainable)
+2. localisation (of specific features of this table)
+
+#### 2. `"findSubjects"` (Subject Matrix table 1)
+
+1. improve table layout: the variable number and unpredictable width of the columns can cause problems depending on the specific structure of a study (e.g. number of events, event occurrences, length of event names, etc.) - possible measures to address this:
+    1. more flexible "hidden columns": in the old table, one can switch between displaying a basic subset of columns and the full set (all columns); in the new table, it should be possible to switch on and off the display of each column individually
+    2. abbreviated header names: use ellipsis (`...`) in header names that are very long and show tooltip when hovering over header, instead of making the whole column wider to fit the header (particularly annoying when the actual column data does not take much space)
+
+#### 6. `"listEventsForSubject"` (Subject Matrix table 2)
+
+1. the internal name of the "Event Date" column in the `ListEventsForSubjectTableFactory` class for configuring the jmesa table should be `"event.date"`, not `"studySubject.createdDate"` (which does not make sense for this column): as soon as the migration is completed and the jmesa table is going to be removed, this column name should be changed to `"event.date"` in the LCTable-based table (but not yet, to avoid unnecessary changes in the `lc-develop` branch)
+2. improve table layout: analogous remarks as in section 2 for `"findSubjects"` table
+3. further layout problem: lists of multiple **event occurrences as independent vertical "mini-tables"** within cells are problematic (suboptimal in several ways: the horizontal alignment of "sub-rows" corresponding to a same event occurrence within a study subject row cannot be enforced between columns; problem with sorting event occurrences, see item 4 below)
+4. **sorting by event date** is not meaningfully implemented: clicking "Event Date" column header results in sorting the study subjects "macro-rows" by study subject label, rather than any sorting related to event dates in any way (as a user would normally expect) -- note that, given the "special" structure of this table (with "mini-tables" for the event occurrences of a study subject, see item 3 above), it not even clear what the semantics of sorting by "event date" should be:
+    1. sorting of the study subject rows by earliest event occurrence?
+    2. sorting of the study subject rows by latest event occurrence?
+    3. secondary sorting of the event occurrences of each study subject within the respective study subject row?
+    4. something else? (but certainly not storing study subjects by study subject label, as currently done)
+5. **filtering by event date** does not work at all
+
+#### General issues (concerning the LCTable library, not individual tables)
+
+1. localisation (of generic table features)
+2. improved "hidden columns" features (see remarks in section 2, `"findSubjects"` table)
+3. some new feature has to be devised to properly accommodate the need for hierarchical structures, without using hacks like the "vertical mini-tables" of the `"listEventsForSubject"` table (see section 6): this feature could be based on some special layout, cell grouping, expandable cells ("accordion" UI), or the like, but (whatever the solution is) it should library-generated according to an appropriate pattern, not *ad hoc* hand-coded in the individual table
