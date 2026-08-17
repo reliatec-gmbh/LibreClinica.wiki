@@ -6,7 +6,7 @@
 | 3 | `studyAuditLogs`                                          | `/StudyAuditLog` |  | `StudyAuditLogTableFactory` |
 | 4 | `listNotes`                                               | `/ViewNotes` | next one to be started | `ListNotesTableFactory` |
 | 5 | `ruleAssignments`                                         | `/ViewRuleAssignment` |  | `ViewRuleAssignmentTableFactory` |
-| 6 | `listEventsForSubject`<br>(Subject Matrix table 2)        | `/ListEventsForSubjects?defId=...` | started | `ListEventsForSubjectTableFactory` |
+| 6 | `listEventsForSubject`<br>(Subject Matrix table 2)        | `/ListEventsForSubjects?defId=...` | implemented | `ListEventsForSubjectTableFactory` |
 | 7 | `listSubjects` (admin)                                    | `/ListSubject` |  | `ListStudySubjectTableFactory` |
 | 8 | `listDiscNotesForCRF`                                     | `/ListDiscNotesForCRFServlet?defId=...` |  | `ListDiscNotesForCRFTableFactory` |
 | 9 | `studyStatistics`                                         | `/MainMenu`<br>`/ChangeStudy` |  | `StudyStatisticsTableFactory` |
@@ -62,12 +62,14 @@ The following to-do list is to keep track of such preexisting issues, as well as
 1. the internal name of the "Event Date" column in the `ListEventsForSubjectTableFactory` class for configuring the jmesa table should be `"event.date"`, not `"studySubject.createdDate"` (which does not make sense for this column): as soon as the migration is completed and the jmesa table is going to be removed, this column name should be changed to `"event.date"` in the LCTable-based table (but not yet, to avoid unnecessary changes in the `lc-develop` branch)
 2. improve table layout: analogous remarks as in section 2 for `"findSubjects"` table
 3. further layout problem: lists of multiple **event occurrences as independent vertical "mini-tables"** within cells are problematic (suboptimal in several ways: the horizontal alignment of "sub-rows" corresponding to a same event occurrence within a study subject row cannot be enforced between columns; problem with sorting event occurrences, see item 4 below)
-4. **sorting by event date** is not meaningfully implemented: clicking "Event Date" column header results in sorting the study subjects "macro-rows" by study subject label, rather than any sorting related to event dates in any way (as a user would normally expect) -- note that, given the "special" structure of this table (with "mini-tables" for the event occurrences of a study subject, see item 3 above), it not even clear what the semantics of sorting by "event date" should be:
+4. **sorting by event date** is not meaningfully implemented (*preexisting bug in legacy jmesa table*): clicking "Event Date" column header results in sorting the study subjects "macro-rows" by study subject label, rather than any sorting related to event dates in any way (as a user would normally expect) — note that, given the "special" structure of this table (with "mini-tables" for the event occurrences of a study subject, see item 3 above), it not even clear what the semantics of sorting by "event date" should be:
     1. sorting of the study subject rows by earliest event occurrence?
     2. sorting of the study subject rows by latest event occurrence?
     3. secondary sorting of the event occurrences of each study subject within the respective study subject row?
     4. something else? (but certainly not storing study subjects by study subject label, as currently done)
-5. **filtering by event date** does not work at all
+
+   Therefore, this feature has been *deactivated* in the migrated table
+5. **filtering by event date** does not work at all (*preexisting bug in legacy jmesa table*): therefore, this feature has been *deactivated* in the migrated table
 
 #### General issues (concerning the LCTable library, not individual tables)
 
