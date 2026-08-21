@@ -4,7 +4,7 @@
 | 1 | `findSubjects`<br>(Subject Matrix table 1)                | `/ListStudySubjects`<br>`/MainMenu`<br>`/ChangeStudy` | implemented | `ListStudySubjectTableFactory` |
 | 2 | `listDiscNotes`                                           | `/ListDiscNotesSubjectServlet`<br>*(unreachable: probably dead code)* | **do not implement** | `ListDiscNotesSubjectTableFactory` |
 | 3 | `studyAuditLogs`                                          | `/StudyAuditLog` |  | `StudyAuditLogTableFactory` |
-| 4 | `listNotes`                                               | `/ViewNotes` | next one to be started | `ListNotesTableFactory` |
+| 4 | `listNotes`                                               | `/ViewNotes` | implemented | `ListNotesTableFactory` |
 | 5 | `ruleAssignments`                                         | `/ViewRuleAssignment` |  | `ViewRuleAssignmentTableFactory` |
 | 6 | `listEventsForSubject`<br>(Subject Matrix table 2)        | `/ListEventsForSubjects?defId=...` | implemented | `ListEventsForSubjectTableFactory` |
 | 7 | `listSubjects` (admin)                                    | `/ListSubject` |  | `ListStudySubjectTableFactory` |
@@ -76,5 +76,5 @@ The following to-do list is to keep track of such preexisting issues, as well as
 1. localisation (of generic table features)
 2. improved "hidden columns" features (see remarks in section 2, `"findSubjects"` table)
 3. if a filter is defined on a hidden column while the column was displayed, and then that column is hidden again, the user does not see that there is a filter active (this is dangerous, because the user may not notice that some records are hidden): add a **warning sign** (perhaps next to the "Clear filter" button), possibly with a tooltip showing the hidden filters
-4. layout improvement: columns should be made wider, when necessary, to completely show the value of the filters (at least for the Select filters)
+4. layout improvement: columns should be made wider, when necessary, to completely show the value of the filters (at least for the Select filters); furthermore, not showing the arrow on the right of the Select filter would help to fully display the filter selection
 5. some new feature has to be devised to properly accommodate the need for hierarchical structures, without using hacks like the "vertical mini-tables" of the `"listEventsForSubject"` table (see section 6): this feature could be based on some special layout, cell grouping, expandable cells ("accordion" UI), or the like, but (whatever the solution is) it should library-generated according to an appropriate pattern, not *ad hoc* hand-coded in the individual table
