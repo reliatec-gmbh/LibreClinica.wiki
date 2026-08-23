@@ -215,7 +215,7 @@ A simple object wrapping the retrieved database results.
 Contains helper methods to facilitate UI generation, standardizing HTMX attribute injection and common components.
 *   **`utcTimestampToString(...)`**: A thread-safe utility mapping `java.util.Date` objects to strings in UTC representation. Mostly used for timestamps found in log files (which should not be adapted to the local time zone).
 *   **`escapeSqlLikeWildcards(...)`**: Escapes `%` and `_` characters to prevent unintended wildcard matching when dealing with free-text database queries (which are mapped to SQL LIKE queries).
-*   **`linkIcon(...)`**: Generates standard clickable icons enclosed in `<a>` tags (e.g., View/Edit actions).
+*   **`actionLink(...)`**: Generates standard clickable "action link" icons enclosed in `<a>` tags (e.g., View/Edit actions).
 
 ---
 
@@ -354,3 +354,64 @@ Detailed modification instructions are omitted for the moment. However, you can 
 - `web/src/main/webapp/WEB-INF/jsp/admin/auditUserActivity.jsp` (JSP template).
 
 As we integrate more tables, we expect patterns to emerge that we can later document or abstract into code.
+
+---
+
+## Appendix: LCTable UI Testing Guide
+
+To ensure automated UI tests remain stable against styling changes, dynamic IDs, and localization/translations, the LCTable library now exposes dedicated `data-test` attributes.
+
+Tests should rely **exclusively** on these attributes to locate elements in the data tables (and *not* on `id` or `class` attributes, for example).
+
+### Attribute Categories
+
+We use four types of test attributes:
+
+#### 1. Application-Specific Data Identifiers (`data-test-<key>`)
+These identify the context of the data (rows and columns) using stable database names or IDs, regardless of sort order or pagination.
+* **Rows (`<tr>`)** carry record-level identifiers. Examples: `data-test-subject="M-001"`, `data-test-note="1"`, `data-test-login="142"`.
+* **Cells (`<td>`)** carry column-level identifiers. Examples: `data-test-event="V1 Inclusion"`, `data-test-crf="inclusion"`.
+
+#### 2. Structural Identifiers (`data-testid`)
+These identify structural components in the UI (like popup containers) that don't have business names.
+* `data-testid="lc-popup-trigger"` (The badge/icon that opens the popup)
+* `data-testid="lc-popup"` (The popup container itself)
+* `data-testid="lc-popup-header"` (The top header of the popup)
+* `data-testid="lc-popup-body"` (The scrollable inner area)
+* `data-testid="lc-popup-item"` (A single occurrence row inside the popup)
+* `data-testid="lc-popup-badge"` (Status badges)
+* `data-testid="action-link"` (Standardized action links)
+
+#### 3. Action Identifiers (`data-test-action`)
+These identify clickable actions in a **locale-independent** way. Do not use link text (e.g.,`aria-label='View'`) as this may break in other languages.
+* Examples: `data-test-action="view"` (or `edit`, `print`, `remove`, `restore`, `delete`, `schedule`, `enter-data`, `sign`).
+
+#### 4. Index Identifiers (`data-test-index`)
+Used exclusively inside repeating popups. It is a **1-based index** indicating the occurrence order within that specific popup (e.g., `data-test-index="1"`, `data-test-index="2"`).
+
+---
+
+### How to Locate Elements (XPath Examples)
+
+Because we avoid duplicating attributes to keep the DOM clean, **you must use descendant logic** to combine the row, the cell, and the component you want to interact with.
+
+**Example 1: Click the "View" action for a specific Subject in the main table**
+```xpath
+//tr[@data-test-subject='M-001']//*[@data-test-action='view']
+```
+
+**Example 2: Open the Event Popup for a specific Subject and Event Definition**
+```xpath
+//tr[@data-test-subject='M-001']//td[@data-test-event='V1 Inclusion']//*[@data-testid='lc-popup-trigger']```
+```
+
+**Example 3: Click "Edit" on the 2nd occurrence inside an open Event Popup**
+```xpath
+//tr[@data-test-subject='M-001']//td[@data-test-event='V1 Inclusion']//*[@data-testid='lc-popup-item' and @data-test-index='2']//*[@data-test-action='edit']
+```
+
+**Example 4: Click "View" for a specific Note in the Discrepancy Notes table**
+```xpath
+//tr[@data-test-note='1']//*[@data-test-action='view']
+```
+(Note: If you need to click the global "Print" action in the toolbar for the Discrepancy Notes table, you can target it directly without a row context: `//*[@data-test-action='print']`)
