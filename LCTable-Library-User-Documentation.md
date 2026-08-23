@@ -1,6 +1,6 @@
 # LCTable Library User Documentation
 
-Author: Giuseppe Del Castillo (independent consultant, working for ReliaTec GmbH on LibreClinica)<br>Created: 2026-07-09<br>Last update: 2026-07-15
+Author: Giuseppe Del Castillo (independent consultant, working for ReliaTec GmbH on LibreClinica)<br>Created: 2026-07-09<br>Last update: 2026-08-23
 
 ## 1. Introduction
 
@@ -285,7 +285,7 @@ The class `AuditUserLoginBean` used as the type parameter defines the data conte
         customTdCol("actions", "Actions", 4, NOT_SORTABLE, clearFilter(),
             AuditUserLoginBean::getUserAccountId,
             (td, userAccountId) ->
-                td.of(linkIcon("View", "ViewUserAccount?userId=" + userAccountId + "&viewFull=yes", "images/bt_View.gif", "View"))
+                td.of(actionLink("View", "ViewUserAccount?userId=" + userAccountId + "&viewFull=yes", "images/bt_View.gif", "View"))
         )
     );
 ```
