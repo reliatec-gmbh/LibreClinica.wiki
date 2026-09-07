@@ -3,7 +3,7 @@
 | 0 | `userLogins` *(already migrated — reference case)*        | `/AuditUserActivity` | implemented | `AuditUserLoginTableFactory` |
 | 1 | `findSubjects`<br>(Subject Matrix table 1)                | `/ListStudySubjects`<br>`/MainMenu`<br>`/ChangeStudy` | implemented | `ListStudySubjectTableFactory` |
 | 2 | `listDiscNotes`                                           | `/ListDiscNotesSubjectServlet`<br>*(unreachable: probably dead code)* | **do not implement** | `ListDiscNotesSubjectTableFactory` |
-| 3 | `studyAuditLogs`                                          | `/StudyAuditLog` |  | `StudyAuditLogTableFactory` |
+| 3 | `studyAuditLogs`                                          | `/StudyAuditLog` | implemented | `StudyAuditLogTableFactory` |
 | 4 | `listNotes`                                               | `/ViewNotes` | implemented | `ListNotesTableFactory` |
 | 5 | `ruleAssignments`                                         | `/ViewRuleAssignment` |  | `ViewRuleAssignmentTableFactory` |
 | 6 | `listEventsForSubject`<br>(Subject Matrix table 2)        | `/ListEventsForSubjects?defId=...` | implemented | `ListEventsForSubjectTableFactory` |
