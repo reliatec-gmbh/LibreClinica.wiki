@@ -8,7 +8,7 @@
 | 5 | `ruleAssignments`                                         | `/ViewRuleAssignment` |  | `ViewRuleAssignmentTableFactory` |
 | 6 | `listEventsForSubject`<br>(Subject Matrix table 2)        | `/ListEventsForSubjects?defId=...` | implemented | `ListEventsForSubjectTableFactory` |
 | 7 | `listSubjects` (admin)                                    | `/ListSubject` |  | `ListStudySubjectTableFactory` |
-| 8 | `listDiscNotesForCRF`                                     | `/ListDiscNotesForCRFServlet?defId=...` |  | `ListDiscNotesForCRFTableFactory` |
+| 8 | `listDiscNotesForCRF`                                     | `/ListDiscNotesForCRFServlet?defId=...` | ***do not implement?*** (apparently not reachable via UI) | `ListDiscNotesForCRFTableFactory` |
 | 9 | `studyStatistics`                                         | `/MainMenu`<br>`/ChangeStudy` |  | `StudyStatisticsTableFactory` |
 | 10 | `studySiteStatistics`                                     | `/MainMenu`<br>`/ChangeStudy` |  | `SiteStatisticsTableFactory` |
 | 11 | `studySubjectStatusStatistics`                            | `/MainMenu`<br>`/ChangeStudy` |  | `StudySubjectStatusStatisticsTableFactory` |
@@ -56,6 +56,10 @@ The following to-do list is to keep track of such preexisting issues, as well as
 1. improve table layout: the variable number and unpredictable width of the columns can cause problems depending on the specific structure of a study (e.g. number of events, event occurrences, length of event names, etc.) - possible measures to address this:
     1. more flexible "hidden columns": in the old table, one can switch between displaying a basic subset of columns and the full set (all columns); in the new table, it should be possible to switch on and off the display of each column individually
     2. abbreviated header names: use ellipsis (`...`) in header names that are very long and show tooltip when hovering over header, instead of making the whole column wider to fit the header (particularly annoying when the actual column data does not take much space)
+
+#### 3. `"studyAuditLogs" ("View Study Log")
+
+1. open audit log for a study participant using a regular link instead of popup window?<br>(this would allow to open an audit log in a new tab, allowing to view multiple audit logs simultaneously, while currently opening a second audit log replaces the first one in the popup window)
 
 #### 6. `"listEventsForSubject"` (Subject Matrix table 2)
 
