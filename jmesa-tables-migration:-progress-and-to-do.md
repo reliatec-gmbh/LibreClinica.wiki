@@ -78,7 +78,7 @@ The following to-do list is to keep track of such preexisting issues, as well as
 #### General issues (concerning the LCTable library, not individual tables)
 
 1. localisation (of generic table features): implemented with one exception
-   - locale-dependent date validation is still to be done (e.g. in "listSubjects", "studyAuditLogs")
+   - locale-dependent date validation (as in "listSubjects" or "studyAuditLogs") is still to be done
 2. improved "hidden columns" features (see remarks in section 2, `"findSubjects"` table)
 3. if a filter is defined on a hidden column while the column was displayed, and then that column is hidden again, the user does not see that there is a filter active (this is dangerous, because the user may not notice that some records are hidden): add a **warning sign** (perhaps next to the "Clear filter" button), possibly with a tooltip showing the hidden filters
 4. layout improvement: columns should be made wider, when necessary, to completely show the value of the filters (at least for the Select filters); furthermore, not showing the arrow on the right of the Select filter would help to fully display the filter selection
