@@ -7,7 +7,7 @@
 | 4 | `listNotes`                                               | `/ViewNotes` | implemented | `ListNotesTableFactory` |
 | 5 | `ruleAssignments`                                         | `/ViewRuleAssignment` |  | `ViewRuleAssignmentTableFactory` |
 | 6 | `listEventsForSubject`<br>(Subject Matrix table 2)        | `/ListEventsForSubjects?defId=...` | implemented | `ListEventsForSubjectTableFactory` |
-| 7 | `listSubjects` (admin)                                    | `/ListSubject` |  | `ListStudySubjectTableFactory` |
+| 7 | `listSubjects` (admin)                                    | `/ListSubject` |  | `ListSubjectTableFactory` |
 | 8 | `listDiscNotesForCRF`                                     | `/ListDiscNotesForCRFServlet?defId=...` | ***do not implement?*** (apparently not reachable via UI) | `ListDiscNotesForCRFTableFactory` |
 | 9 | `studyStatistics`                                         | `/MainMenu`<br>`/ChangeStudy` |  | `StudyStatisticsTableFactory` |
 | 10 | `studySiteStatistics`                                     | `/MainMenu`<br>`/ChangeStudy` |  | `SiteStatisticsTableFactory` |
