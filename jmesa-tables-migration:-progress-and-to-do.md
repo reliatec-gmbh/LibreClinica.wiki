@@ -7,13 +7,13 @@
 | 4 | `listNotes`                                               | `/ViewNotes` | implemented | `ListNotesTableFactory` |
 | 5 | `ruleAssignments`                                         | `/ViewRuleAssignment` |  | `ViewRuleAssignmentTableFactory` |
 | 6 | `listEventsForSubject`<br>(Subject Matrix table 2)        | `/ListEventsForSubjects?defId=...` | implemented | `ListEventsForSubjectTableFactory` |
-| 7 | `listSubjects` (admin)                                    | `/ListSubject` |  | `ListSubjectTableFactory` |
+| 7 | `listSubjects` (admin)                                    | `/ListSubject` | implemented | `ListSubjectTableFactory` |
 | 8 | `listDiscNotesForCRF`                                     | `/ListDiscNotesForCRFServlet?defId=...` | ***do not implement?*** (apparently not reachable via UI) | `ListDiscNotesForCRFTableFactory` |
 | 9 | `studyStatistics`                                         | `/MainMenu`<br>`/ChangeStudy` |  | `StudyStatisticsTableFactory` |
 | 10 | `studySiteStatistics`                                     | `/MainMenu`<br>`/ChangeStudy` |  | `SiteStatisticsTableFactory` |
 | 11 | `studySubjectStatusStatistics`                            | `/MainMenu`<br>`/ChangeStudy` |  | `StudySubjectStatusStatisticsTableFactory` |
 | 12 | `subjectEventStatusStatistics`                            | `/MainMenu`<br>`/ChangeStudy` |  | `EventStatusStatisticsTableFactory` |
-| 13 | `scheduledJobs`                                           | `/pages/listCurrentScheduledJobs` |  | `ScheduledJobTableFactory` |
+| 13 | `scheduledJobs`                                           | `/pages/listCurrentScheduledJobs` | implemented | `ScheduledJobTableFactory` |
 | 14 | `databaseChangeLogs` *(inline)*                           | `/AuditDatabase` |  | *No factory class. Built inline in method*<br>`AuditDatabaseServlet`<br>`.renderAuditDatabaseTable(...)` |
 | 15 | `studies` *(inline)*                                      | `/ViewCRF?crfId=...` |  | *No factory class. Built inline in method*<br>`ViewCRFServlet`<br>`.renderStudiesTable(...)` |
 | 16 | `sdv` *(inline)*<br>"View by Event CRF" tab               | `/pages/viewAllSubjectSDVtmp?studyId=...` |  | *No factory class. Built inline in method*<br>`SDVUtil`<br>`.renderEventCRFTableWithLimit(...)` |
