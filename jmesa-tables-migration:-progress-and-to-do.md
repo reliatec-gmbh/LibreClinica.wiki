@@ -17,7 +17,7 @@
 | 14 | `databaseChangeLogs` *(inline)*                           | `/AuditDatabase` | implemented | *No factory class. Built inline in method*<br>`AuditDatabaseServlet`<br>`.renderAuditDatabaseTable(...)` |
 | 15 | `studies` *(inline)*                                      | `/ViewCRF?module=admin&crfId=...` | implemented | *No factory class. Built inline in method*<br>`ViewCRFServlet`<br>`.renderStudiesTable(...)` |
 | 16 | `sdv` *(inline)*<br>"View by Event CRF" tab               | `/pages/viewAllSubjectSDVtmp?studyId=...` |  | *No factory class. Built inline in method*<br>`SDVUtil`<br>`.renderEventCRFTableWithLimit(...)` |
-| 17 | `sdv` *(inline)*<br>"View by Study Subject ID" (isolated) | `/pages/viewAllSubjectSDV?studyId=...&studySubjectId=...` |  | *No factory class. Built inline in method*<br>`SDVUtil`<br>`.renderSubjectsTableWithLimit(...)` |
+| 17 | `sdv` *(inline)*<br>"View by Study Subject ID" (isolated) | `/pages/viewAllSubjectSDV?studyId=...&studySubjectId=...` | ***do not implement?*** (apparently not reachable via UI) | *No factory class. Built inline in method*<br>`SDVUtil`<br>`.renderSubjectsTableWithLimit(...)` |
 | 18 | `sdv` *(inline)*<br>—                                     | *(no page, probably dead code)* | **do not implement** | *No factory class. Built inline in method*<br>`SDVUtil`<br>`.renderSubjectsAggregateTable(...)` |
 | 19 | `s_sdv`<br>"View by Study Subject ID" tab                 | `/pages/viewSubjectAggregate?studyId=...` |  | `SubjectIdSDVFactory` |
 
