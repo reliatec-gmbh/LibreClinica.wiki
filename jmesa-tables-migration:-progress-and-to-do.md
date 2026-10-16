@@ -57,7 +57,7 @@ The following to-do list is to keep track of such preexisting issues, as well as
     1. more flexible "hidden columns": in the old table, one can switch between displaying a basic subset of columns and the full set (all columns); in the new table, it should be possible to switch on and off the display of each column individually
     2. abbreviated header names: use ellipsis (`...`) in header names that are very long and show tooltip when hovering over header, instead of making the whole column wider to fit the header (particularly annoying when the actual column data does not take much space)
 
-#### 3. `"studyAuditLogs" ("View Study Log")
+#### 3. `"studyAuditLogs"` ("View Study Log")
 
 1. open audit log for a study participant using a regular link instead of popup window?<br>(this would allow to open an audit log in a new tab, allowing to view multiple audit logs simultaneously, while currently opening a second audit log replaces the first one in the popup window)
 
@@ -74,6 +74,10 @@ The following to-do list is to keep track of such preexisting issues, as well as
 
    Therefore, this feature has been *deactivated* in the migrated table
 5. **filtering by event date** does not work at all (*preexisting bug in legacy jmesa table*): therefore, this feature has been *deactivated* in the migrated table
+
+#### 7. `"listSubjects"` admin ("Administer Subjects")
+
+1. The date filter does not fully work as it should: certain incorrect dates (e.g. `10-abc-2026`, where the middle part consists of 3 letters but is not a correct month, or even `10-sep-2026` where only the case is not what is expected) are accepted by the validator, but cause *no filtering* at all. In such case one would expect that either the validation clearly fails or that an empty set of results is returned (because no date in the table literally matches). Furthermore, the validator should be more tolerant and accept correct months regardless of case (e.g. `Sep`, `sep`, `SEP`, or even `sEp`, should all be accepted).
 
 #### General issues (concerning the LCTable library, not individual tables)
 
