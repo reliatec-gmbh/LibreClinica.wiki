@@ -5,7 +5,7 @@
 | 2 | `listDiscNotes`                                           | `/ListDiscNotesSubjectServlet`<br>*(unreachable: probably dead code)* | **do not implement** | `ListDiscNotesSubjectTableFactory` |
 | 3 | `studyAuditLogs`                                          | `/StudyAuditLog` | implemented | `StudyAuditLogTableFactory` |
 | 4 | `listNotes`                                               | `/ViewNotes` | implemented | `ListNotesTableFactory` |
-| 5 | `ruleAssignments`                                         | `/ViewRuleAssignment` |  | `ViewRuleAssignmentTableFactory` |
+| 5 | `ruleAssignments`                                         | `/ViewRuleAssignment` | implemented | `ViewRuleAssignmentTableFactory` |
 | 6 | `listEventsForSubject`<br>(Subject Matrix table 2)        | `/ListEventsForSubjects?defId=...` | implemented | `ListEventsForSubjectTableFactory` |
 | 7 | `listSubjects` (admin)                                    | `/ListSubject` | implemented | `ListSubjectTableFactory` |
 | 8 | `listDiscNotesForCRF`                                     | `/ListDiscNotesForCRFServlet?defId=...` | ***do not implement?*** (apparently not reachable via UI) | `ListDiscNotesForCRFTableFactory` |
